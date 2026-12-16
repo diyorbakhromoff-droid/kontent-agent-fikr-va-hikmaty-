@@ -1,0 +1,20 @@
+{
+ "reel": "reel085",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Kibr oqibati — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-071",
+   "ok": "A",
+   "src": "Qur'on, Qasas surasi, 81-oyat"
+  },
+  {
+   "key": "anbiyo-066",
+   "ok": "C",
+   "src": "Qur'on, Yunus surasi, 90–91-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

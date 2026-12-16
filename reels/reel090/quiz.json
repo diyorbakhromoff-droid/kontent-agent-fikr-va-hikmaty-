@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#4C5DF5",
+  "#FFFFFF",
+  "#FFE45E"
+ ],
+ "banner": "Ikkinchisida ko'pchilik adashadi",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Tolut qo'shini jangga ketayotib qanday sinov bilan sinaldi?",
+   "opts": [
+    "Uch kun ro'za tutish",
+    "Daryodan bir hovuchdan ortiq ichmaslik",
+    "Tog'dan oshib o'tish",
+    "Qurollarni tashlash"
+   ],
+   "ok": "B",
+   "x": "Tolut: «Kim undan ichsa, mendan emas. Bir hovuch olgan bundan mustasno», dedi. Ozchiliqdan boshqa hammasi ichdi.",
+   "src": "Qur'on, Baqara surasi, 249-oyat"
+  },
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Tolut qo'shinidagi qaysi yigit zolim Jolutni o'ldirdi?",
+   "opts": [
+    "Sulaymon",
+    "Muso",
+    "Dovud",
+    "Horun"
+   ],
+   "ok": "C",
+   "x": "Dovud Jolutni o'ldirdi. Alloh unga podshohlik va hikmat berdi.",
+   "src": "Qur'on, Baqara surasi, 251-oyat"
+  }
+ ]
+}

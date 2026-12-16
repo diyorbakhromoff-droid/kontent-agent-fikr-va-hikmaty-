@@ -1,0 +1,20 @@
+{
+ "reel": "reel088",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Saba malikasi — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-227",
+   "ok": "B",
+   "src": "Qur'on, Naml surasi, 35-oyat"
+  },
+  {
+   "key": "anbiyo-228",
+   "ok": "C",
+   "src": "Qur'on, Naml surasi, 39–40-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

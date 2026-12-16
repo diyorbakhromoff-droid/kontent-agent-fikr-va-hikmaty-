@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#FFB59A",
+  "#FFF7F1",
+  "#5A1A2B"
+ ],
+ "banner": "2 ta savol — nechtasini topasiz?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Sahroda Alloh Bani Isroilga osmondan qanday taom tushirdi?",
+   "opts": [
+    "Non va asal",
+    "Mann va salvo",
+    "Xurmo va sut",
+    "Baliq va guruch"
+   ],
+   "ok": "B",
+   "x": "Ularni bulut bilan soyaladi va ularga mann va salvo tushirdi.",
+   "src": "Qur'on, Baqara surasi, 57-oyat"
+  },
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Muqaddas yerga kirishdan bosh tortgan Bani Isroil qanday jazolandi?",
+   "opts": [
+    "Qirq yil sahroda adashib yurdi",
+    "Qul qilib olindi",
+    "To'fonda g'arq bo'ldi",
+    "Tosh yog'dirildi"
+   ],
+   "ok": "A",
+   "x": "Alloh: «U yer ularga 40 yil harom qilindi. Ular yer yuzida adashib yurishadi», dedi.",
+   "src": "Qur'on, Moida surasi, 26-oyat"
+  }
+ ]
+}

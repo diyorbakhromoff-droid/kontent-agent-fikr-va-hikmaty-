@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#B7C59A",
+  "#FAF7EC",
+  "#2F3E2C"
+ ],
+ "banner": "2/2 topsangiz — zo'rsiz!",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Saba malikasi Sulaymon alayhissalomning maktubiga javoban nima yubordi?",
+   "opts": [
+    "Qo'shin",
+    "Hadya",
+    "Maktub",
+    "Elchi bilan tahdid"
+   ],
+   "ok": "B",
+   "x": "U: «Men ularga hadya yuboraman-da, elchilar nima bilan qaytishini kutaman», dedi.",
+   "src": "Qur'on, Naml surasi, 35-oyat"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Malikaning taxtini ko'z ochib-yumguncha keltirib bergan kim edi?",
+   "opts": [
+    "Jinlardan biri",
+    "Hudhud",
+    "Kitobdan ilmi bor kishi",
+    "Farishta"
+   ],
+   "ok": "C",
+   "x": "Jinlardan biri «o'rningdan turguningcha keltiraman», dedi. Kitobdan ilmi bor kishi esa: «Ko'z ochib-yumguningcha keltiraman», dedi.",
+   "src": "Qur'on, Naml surasi, 39–40-oyatlar"
+  }
+ ]
+}

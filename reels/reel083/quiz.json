@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#8FDDB8",
+  "#FFFFFF",
+  "#0F3D36"
+ ],
+ "banner": "2 ta savol — nechtasini topasiz?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Qur'onga ko'ra, qaysi payg'ambarning ismi undan oldin hech kimga qo'yilmagan edi?",
+   "opts": [
+    "Ismoil",
+    "Yahyo",
+    "Ilyos",
+    "Yusuf"
+   ],
+   "ok": "B",
+   "x": "Alloh: «Ey Zakariyo, senga ismi Yahyo bo'lgan o'g'il xushxabarini beramiz. Undan oldin unga hech kimni adash qilmadik», dedi.",
+   "src": "Qur'on, Maryam surasi, 7-oyat"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Zakariyo alayhissalom alomat so'raganda, unga qanday alomat berildi?",
+   "opts": [
+    "Uch kun gapira olmasligi",
+    "Tushida farishta ko'rishi",
+    "Hassasi gullashi",
+    "Osmonda yulduz chiqishi"
+   ],
+   "ok": "A",
+   "x": "Sog'-salomat bo'la turib, uch kecha-kunduz odamlarga gapira olmasligi — faqat ishora bilan.",
+   "src": "Qur'on, Maryam surasi, 10-oyat; Oli Imron, 41"
+  }
+ ]
+}

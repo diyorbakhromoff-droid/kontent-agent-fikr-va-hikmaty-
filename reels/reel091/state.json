@@ -1,0 +1,20 @@
+{
+ "reel": "reel091",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Iblis kibri — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-015",
+   "ok": "A",
+   "src": "Qur'on, A'rof surasi, 12-oyat"
+  },
+  {
+   "key": "anbiyo-158",
+   "ok": "B",
+   "src": "Qur'on, A'rof surasi, 14-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

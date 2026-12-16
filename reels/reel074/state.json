@@ -1,0 +1,20 @@
+{
+ "reel": "reel074",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Muso hassasi — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-062",
+   "ok": "A",
+   "src": "Qur'on, Toha surasi, 20-oyat"
+  },
+  {
+   "key": "anbiyo-208",
+   "ok": "B",
+   "src": "Qur'on, Toha surasi, 17–18-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

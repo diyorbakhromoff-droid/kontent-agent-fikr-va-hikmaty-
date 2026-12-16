@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#FFB59A",
+  "#FFF7F1",
+  "#5A1A2B"
+ ],
+ "banner": "2/2 topsangiz — zo'rsiz!",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Akalari hasad qilib, Yusuf alayhissalomni qayerga tashlashdi?",
+   "opts": [
+    "Daryoga",
+    "G'orga",
+    "Quduqqa",
+    "Sahroga"
+   ],
+   "ok": "C",
+   "x": "Ular uni quduq tubiga tashlashga kelishdilar — biror karvon olib ketsin, deb.",
+   "src": "Qur'on, Yusuf surasi, 15-oyat"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Akalari otalariga Yusuf haqida qanday yolg'on aytishdi?",
+   "opts": [
+    "Uni bo'ri yedi",
+    "Yo'qolib qoldi",
+    "Daryoga cho'kdi",
+    "Karvon olib ketdi"
+   ],
+   "ok": "A",
+   "x": "Ular ko'ylakni yolg'on qonga bo'yab keltirishdi. Ya'qub alayhissalom esa: «Endi go'zal sabr qilaman», dedi.",
+   "src": "Qur'on, Yusuf surasi, 17–18-oyatlar"
+  }
+ ]
+}

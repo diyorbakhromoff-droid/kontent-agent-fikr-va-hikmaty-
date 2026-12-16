@@ -1,0 +1,20 @@
+{
+ "reel": "reel077",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Dovud mo'jizalari — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-074",
+   "ok": "C",
+   "src": "Qur'on, Saba surasi, 10-11-oyatlar"
+  },
+  {
+   "key": "anbiyo-075",
+   "ok": "A",
+   "src": "Qur'on, Saba surasi, 10-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

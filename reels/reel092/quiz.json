@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#B9A8F7",
+  "#FFFFFF",
+  "#2B1A4E"
+ ],
+ "banner": "2 ta savol — nechtasini topasiz?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Lut qavmi Lut va uning ahlini shahardan haydashga nimani bahona qildi?",
+   "opts": [
+    "«Ular kambag'al» deb",
+    "«Ular poklanuvchi odamlar» deb",
+    "«Ular begona» deb",
+    "«Ular sehrgar» deb"
+   ],
+   "ok": "B",
+   "x": "Ular: «Ularni qishlog'ingizdan chiqaringlar, ular poklanuvchi odamlar», deyishdi. Poklik ularga ayb bo'lib ko'rindi.",
+   "src": "Qur'on, A'rof surasi, 82-oyat"
+  },
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Farishtalar Lut alayhissalomga tunda shahardan chiqib ketayotganda nima qilmaslikni buyurdi?",
+   "opts": [
+    "Gapirmaslikni",
+    "To'xtamaslikni",
+    "Ortga o'girilib qarashni",
+    "Yuk olmaslikni"
+   ],
+   "ok": "C",
+   "x": "«Ahling bilan tunda yo'lga chiq. Hech biringiz ortga o'girilib qaramasin», deyildi. Azob tong payti keldi.",
+   "src": "Qur'on, Hud surasi, 81-oyat"
+  }
+ ]
+}

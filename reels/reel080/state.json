@@ -1,0 +1,20 @@
+{
+ "reel": "reel080",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Solih alayhissalom mo'jizasi — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-031",
+   "ok": "A",
+   "src": "Qur'on, Hud surasi, 64-oyat"
+  },
+  {
+   "key": "anbiyo-116",
+   "ok": "B",
+   "src": "Qur'on, Shuaro surasi, 155-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

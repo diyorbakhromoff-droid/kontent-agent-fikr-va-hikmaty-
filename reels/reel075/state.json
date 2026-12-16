@@ -1,0 +1,20 @@
+{
+ "reel": "reel075",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Sulaymon alayhissalom — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-078",
+   "ok": "B",
+   "src": "Qur'on, Naml surasi, 16-oyat"
+  },
+  {
+   "key": "anbiyo-079",
+   "ok": "D",
+   "src": "Qur'on, Naml surasi, 20–22-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

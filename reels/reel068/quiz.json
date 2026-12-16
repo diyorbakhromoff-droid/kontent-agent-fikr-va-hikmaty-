@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#FFD36B",
+  "#FFFDF5",
+  "#3A2414"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Karvon Misrdan chiqishi bilan, uzoqda turgan Ya'qub alayhissalom nima dedi?",
+   "opts": [
+    "«Yo'lga chiqing»",
+    "«Yusufning hidini sezyapman»",
+    "«Tushimda ko'rdim»",
+    "«Dasturxon yozing»"
+   ],
+   "ok": "B",
+   "x": "U zot: «Agar meni aqldan ozgan demasangiz, men Yusufning hidini sezyapman», dedilar. Ko'ylak yetib kelgach, ko'zlari yana ko'ra boshladi.",
+   "src": "Qur'on, Yusuf surasi, 94-oyat"
+  }
+ ]
+}

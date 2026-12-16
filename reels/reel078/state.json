@@ -1,0 +1,20 @@
+{
+ "reel": "reel078",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Go'dak Muso — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-060",
+   "ok": "B",
+   "src": "Qur'on, Qasas surasi, 7-oyat; Toha, 39"
+  },
+  {
+   "key": "anbiyo-132",
+   "ok": "C",
+   "src": "Qur'on, Qasas surasi, 12–13-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

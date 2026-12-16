@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#B7C59A",
+  "#FAF7EC",
+  "#2F3E2C"
+ ],
+ "banner": "Ikkinchisida ko'pchilik adashadi",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Go'dak Musoni Fir'avndan qutqarish uchun onasi nima qildi?",
+   "opts": [
+    "Qo'shnisiga berdi",
+    "Sandiqqa solib daryoga qo'ydi",
+    "G'orga yashirdi",
+    "Boshqa shaharga ketdi"
+   ],
+   "ok": "B",
+   "x": "Alloh onasiga ilhom qildi: «Uni emizgin. Xavf sezsang, daryoga tashla. Qo'rqma ham, g'am ham yema.»",
+   "src": "Qur'on, Qasas surasi, 7-oyat; Toha, 39"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Fir'avn saroyidagi go'dak Muso onasiga qanday qaytarildi?",
+   "opts": [
+    "Fir'avn o'zi qaytardi",
+    "Uni o'g'irlab ketishdi",
+    "Boshqa enagalarni emmadi",
+    "Onasi saroyga ishga kirdi"
+   ],
+   "ok": "C",
+   "x": "Alloh uni boshqa enagalardan to'sdi. Opasi: «Uni boqadigan xonadonni ko'rsataymi?» dedi. Shunday qilib, onasining ko'zi quvondi.",
+   "src": "Qur'on, Qasas surasi, 12–13-oyatlar"
+  }
+ ]
+}

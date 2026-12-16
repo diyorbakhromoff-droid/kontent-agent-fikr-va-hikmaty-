@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#FFB59A",
+  "#FFF7F1",
+  "#5A1A2B"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Dovud alayhissalom huzuriga kelgan da'vogarlardan birining nechta qo'yi bor edi?",
+   "opts": [
+    "Qirqta",
+    "Yetmishta",
+    "To'qson to'qqizta",
+    "Yuzta"
+   ],
+   "ok": "C",
+   "x": "U: «Birodarimning to'qson to'qqizta qo'yi bor, menda esa bitta. U shuni ham menga ber, deyapti», dedi.",
+   "src": "Qur'on, Sod surasi, 23-oyat"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "reel": "reel086",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Sahrodagi Bani Isroil — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-136",
+   "ok": "B",
+   "src": "Qur'on, Baqara surasi, 57-oyat"
+  },
+  {
+   "key": "anbiyo-216",
+   "ok": "A",
+   "src": "Qur'on, Moida surasi, 26-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

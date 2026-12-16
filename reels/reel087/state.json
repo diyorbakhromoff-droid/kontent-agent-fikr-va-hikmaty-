@@ -1,0 +1,20 @@
+{
+ "reel": "reel087",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Tur tog'i voqeasi — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-214",
+   "ok": "C",
+   "src": "Qur'on, A'rof surasi, 142-oyat"
+  },
+  {
+   "key": "anbiyo-068",
+   "ok": "C",
+   "src": "Qur'on, Toha surasi, 88-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

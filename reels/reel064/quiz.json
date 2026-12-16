@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#FF7A6B",
+  "#FFF4EA",
+  "#23203F"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Odam alayhissalomning o'g'li birodarini o'ldirib qo'ydi. Uni qanday ko'mishni u kimdan o'rgandi?",
+   "opts": [
+    "Burgutdan",
+    "Qarg'adan",
+    "Kaptardan",
+    "Hudhuddan"
+   ],
+   "ok": "B",
+   "x": "Alloh yerni kovlayotgan bir qarg'ani yubordi. U qarg'aga qarab: «Shu qarg'achalik ham bo'lolmadimmi?» deb pushaymon bo'ldi.",
+   "src": "Qur'on, Moida surasi, 31-oyat"
+  }
+ ]
+}

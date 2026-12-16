@@ -1,0 +1,20 @@
+{
+ "reel": "reel083",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Zakariyo alayhissalom duosi — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-092",
+   "ok": "B",
+   "src": "Qur'on, Maryam surasi, 7-oyat"
+  },
+  {
+   "key": "anbiyo-091",
+   "ok": "A",
+   "src": "Qur'on, Maryam surasi, 10-oyat; Oli Imron, 41"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

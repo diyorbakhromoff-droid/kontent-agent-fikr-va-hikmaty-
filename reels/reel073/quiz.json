@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#4C5DF5",
+  "#FFFFFF",
+  "#FFE45E"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Zoriyot surasiga ko'ra, Lut qavmi shahrida nechta musulmon xonadoni bor edi?",
+   "opts": [
+    "O'nta",
+    "Yo'q edi",
+    "Uchta",
+    "Bitta"
+   ],
+   "ok": "D",
+   "x": "Butun shaharda faqat bitta musulmon xonadon topildi — Lut alayhissalomning xonadoni.",
+   "src": "Qur'on, Zoriyot surasi, 36-oyat"
+  }
+ ]
+}

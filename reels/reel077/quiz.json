@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#2EC4B6",
+  "#FFFFFF",
+  "#102A3B"
+ ],
+ "banner": "2 ta savol — nechtasini topasiz?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Alloh Dovud alayhissalom uchun qaysi narsani yumshoq qilib bergan edi?",
+   "opts": [
+    "Toshni",
+    "Yog'ochni",
+    "Temirni",
+    "Oltinni"
+   ],
+   "ok": "C",
+   "x": "Alloh unga temirni yumshoq qildi va sovut yasashni o'rgatdi.",
+   "src": "Qur'on, Saba surasi, 10-11-oyatlar"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Dovud alayhissalom tasbeh aytganida unga kimlar jo'r bo'lardi?",
+   "opts": [
+    "Tog'lar va qushlar",
+    "Farishtalar",
+    "Shogirdlari",
+    "Baliqlar"
+   ],
+   "ok": "A",
+   "x": "Alloh: «Ey tog'lar, u bilan birga tasbeh aytinglar, qushlar ham!» dedi.",
+   "src": "Qur'on, Saba surasi, 10-oyat"
+  }
+ ]
+}

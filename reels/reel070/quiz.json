@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#2EC4B6",
+  "#FFFFFF",
+  "#102A3B"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Qur'onga ko'ra, Nuh to'foni qanday alomat bilan boshlandi?",
+   "opts": [
+    "Osmondan tosh yog'di",
+    "Dengiz toshib ketdi",
+    "Tog' yorilib ketdi",
+    "Tandirdan suv qaynab chiqdi"
+   ],
+   "ok": "D",
+   "x": "Amrimiz kelib, tandir qaynab chiqqanda, Nuhga: «Har turdan bir juftni kemaga ol», deyildi.",
+   "src": "Qur'on, Hud surasi, 40-oyat"
+  }
+ ]
+}

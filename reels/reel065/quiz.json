@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#B9A8F7",
+  "#FFFFFF",
+  "#2B1A4E"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Sulaymon alayhissalom vafot etganini jinlar qanday bilib qolishdi?",
+   "opts": [
+    "Taxti qulab tushdi",
+    "Hudhud xabar berdi",
+    "Hassasini qurt yedi",
+    "Ovozi o'chib qoldi"
+   ],
+   "ok": "C",
+   "x": "U zot hassaga suyangan holda vafot etgan edi. Qurt hassani yeb, u yiqilgandagina jinlar bildi. G'aybni bilganlarida, xorlovchi azobda qolib ketmas edilar.",
+   "src": "Qur'on, Saba surasi, 14-oyat"
+  }
+ ]
+}

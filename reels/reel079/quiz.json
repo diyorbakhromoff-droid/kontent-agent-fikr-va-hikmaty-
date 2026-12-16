@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#F6A8C0",
+  "#FFFFFF",
+  "#481232"
+ ],
+ "banner": "2/2 topsangiz — zo'rsiz!",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Nuh alayhissalom qavmi orasida qancha yil turdi?",
+   "opts": [
+    "Yuz yil",
+    "Uch yuz yil",
+    "To'qqiz yuz ellik yil",
+    "Ming yil"
+   ],
+   "ok": "C",
+   "x": "Ming yildan ellik yil kam — 950 yil qavmini da'vat qildi.",
+   "src": "Qur'on, Ankabut surasi, 14-oyat"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Nuh alayhissalom da'vat qilganda, qavmi uni eshitmaslik uchun nima qilardi?",
+   "opts": [
+    "Uydan chiqmasdi",
+    "Barmoqlarini quloqlariga tiqardi",
+    "Qo'shiq aytardi",
+    "Toshbo'ron qilardi"
+   ],
+   "ok": "B",
+   "x": "Barmoqlarini quloqlariga tiqib, kiyimlariga o'ranib olishardi va kibr bilan o'jarlik qilishardi.",
+   "src": "Qur'on, Nuh surasi, 7-oyat"
+  }
+ ]
+}

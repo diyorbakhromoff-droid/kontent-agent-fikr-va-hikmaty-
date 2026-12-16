@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#FFD36B",
+  "#FFFDF5",
+  "#3A2414"
+ ],
+ "banner": "2/2 topsangiz — zo'rsiz!",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Boyligi bilan kibrlangan Qorunning oqibati nima bo'ldi?",
+   "opts": [
+    "Yer uni uyi bilan yutdi",
+    "Dengizga g'arq bo'ldi",
+    "Kambag'al bo'lib qoldi",
+    "Shahridan quvildi"
+   ],
+   "ok": "A",
+   "x": "Alloh uni ham, uyini ham yerga yuttirdi. Unga yordam beradigan hech kim topilmadi.",
+   "src": "Qur'on, Qasas surasi, 81-oyat"
+  },
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Fir'avn dengizda g'arq bo'layotganida nima dedi?",
+   "opts": [
+    "«Musoni tutinglar»",
+    "«Men eng oliy robbman»",
+    "«Iymon keltirdim»",
+    "Hech narsa demadi"
+   ],
+   "ok": "C",
+   "x": "U: «Bani Isroil iymon keltirgan zotdan boshqa iloh yo'qligiga iymon keltirdim», dedi. Lekin bu iymon kech qolgan edi.",
+   "src": "Qur'on, Yunus surasi, 90–91-oyatlar"
+  }
+ ]
+}

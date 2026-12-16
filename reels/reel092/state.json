@@ -1,0 +1,20 @@
+{
+ "reel": "reel092",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Lut qavmi — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-186",
+   "ok": "B",
+   "src": "Qur'on, A'rof surasi, 82-oyat"
+  },
+  {
+   "key": "anbiyo-187",
+   "ok": "C",
+   "src": "Qur'on, Hud surasi, 81-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

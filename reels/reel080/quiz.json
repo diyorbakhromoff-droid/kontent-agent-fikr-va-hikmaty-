@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#4C5DF5",
+  "#FFFFFF",
+  "#FFE45E"
+ ],
+ "banner": "2 ta savol — nechtasini topasiz?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Solih alayhissalomning qavmiga Allohdan qanday mo'jiza berilgan edi?",
+   "opts": [
+    "Urg'ochi tuya",
+    "Oq ot",
+    "Uchar qush",
+    "Oltin buzoq"
+   ],
+   "ok": "A",
+   "x": "Bu Allohning tuyasi edi — unga yomonlik qilmaslik buyurilgan edi.",
+   "src": "Qur'on, Hud surasi, 64-oyat"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Tuya bilan qavm o'rtasida suv qanday taqsimlangan edi?",
+   "opts": [
+    "Ertalab tuyaga, kechqurun ularga",
+    "Bir kun tuyaga, bir kun ularga",
+    "Faqat tuyaga",
+    "Hammaga barobar"
+   ],
+   "ok": "B",
+   "x": "Solih alayhissalom: «Bir kun suv ichish navbati uniki, belgilangan bir kun sizlarniki», dedi.",
+   "src": "Qur'on, Shuaro surasi, 155-oyat"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#7CC6E8",
+  "#FFFFFF",
+  "#0B2545"
+ ],
+ "banner": "Ikkinchisida ko'pchilik adashadi",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "To'lg'oq paytida Maryam onamizga xurmo daraxtini nima qilish buyurildi?",
+   "opts": [
+    "Soyasida o'tirish",
+    "Tanasini silkitish",
+    "Shoxini sindirish",
+    "Yonida duo qilish"
+   ],
+   "ok": "B",
+   "x": "«Xurmo tanasini o'zingga tomon silkit — senga yangi uzilgan xurmo to'kiladi.»",
+   "src": "Qur'on, Maryam surasi, 25-oyat"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Maryam onamiz go'dakni ko'tarib qavmiga kelganda qanday nazr qilgan edi?",
+   "opts": [
+    "Uch kun ovqat yemaslik",
+    "Gapirmaslik ro'zasi",
+    "Masjiddan chiqmaslik",
+    "Qurbonlik qilish"
+   ],
+   "ok": "B",
+   "x": "«Men Rahmonga ro'za nazr qildim, bugun hech kim bilan gaplashmayman», deb ishora qildi.",
+   "src": "Qur'on, Maryam surasi, 26-oyat"
+  }
+ ]
+}

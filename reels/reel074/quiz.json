@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#7CC6E8",
+  "#FFFFFF",
+  "#0B2545"
+ ],
+ "banner": "2 ta savol — nechtasini topasiz?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Muso alayhissalom hassasini yerga tashlaganida u nimaga aylandi?",
+   "opts": [
+    "Ilonga",
+    "Daraxtga",
+    "Qushga",
+    "Olovga"
+   ],
+   "ok": "A",
+   "x": "Alloh: «Uni tashla», dedi. U tashlagan edi, hassa yugurib yuruvchi ilonga aylandi.",
+   "src": "Qur'on, Toha surasi, 20-oyat"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "«Qo'lingdagi nima, ey Muso?» deb so'ralganda, u hassasini nimaga ishlatishini aytdi?",
+   "opts": [
+    "Faqat yo'lda tayanishga",
+    "Suyanib, qo'ylarga barg qoqishga",
+    "Dushmanni haydashga",
+    "Suv izlashga"
+   ],
+   "ok": "B",
+   "x": "U: «Bu hassam. Unga suyanaman, u bilan qo'ylarimga barg qoqaman, yana boshqa hojatlarim ham bor», dedi.",
+   "src": "Qur'on, Toha surasi, 17–18-oyatlar"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#B7C59A",
+  "#FAF7EC",
+  "#2F3E2C"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Muso alayhissalom uchrashuv joyidan o'tib ketganini qaysi alomatdan bildi?",
+   "opts": [
+    "Baliq dengizga ketib qolgani",
+    "Quyosh botib qolgani",
+    "Qush qo'nib qolgani",
+    "Daraxt qurib qolgani"
+   ],
+   "ok": "A",
+   "x": "Yo'l uchun olingan baliq g'alati tarzda dengizga yo'l topib ketgan edi. Muso: «Biz izlagan joy o'sha edi», dedi.",
+   "src": "Qur'on, Kahf surasi, 61–64-oyatlar"
+  }
+ ]
+}

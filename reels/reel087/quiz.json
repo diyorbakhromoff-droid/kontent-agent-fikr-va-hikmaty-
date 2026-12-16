@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#2EC4B6",
+  "#FFFFFF",
+  "#102A3B"
+ ],
+ "banner": "Ikkinchisida ko'pchilik adashadi",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Muso alayhissalomning Robbisi bilan belgilangan uchrashuv muddati jami qancha bo'ldi?",
+   "opts": [
+    "Yetti kun",
+    "O'ttiz kun",
+    "Qirq kecha",
+    "Bir yil"
+   ],
+   "ok": "C",
+   "x": "30 kechaga va'dalashildi, yana 10 kecha qo'shildi — jami 40 kecha.",
+   "src": "Qur'on, A'rof surasi, 142-oyat"
+  },
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Muso alayhissalom Tur tog'iga ketganida qavmi nimaga sig'ina boshladi?",
+   "opts": [
+    "Quyoshga",
+    "Olovga",
+    "Buzoq haykaliga",
+    "Yulduzlarga"
+   ],
+   "ok": "C",
+   "x": "Somiriy zeb-ziynatlardan ovoz chiqaradigan buzoq haykali yasadi, ular unga sig'inishdi.",
+   "src": "Qur'on, Toha surasi, 88-oyat"
+  }
+ ]
+}

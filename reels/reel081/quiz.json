@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#FF7A6B",
+  "#FFF4EA",
+  "#23203F"
+ ],
+ "banner": "Ikkinchisida ko'pchilik adashadi",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Ibrohim alayhissalom o'liklarning qanday tiriltirilishini ko'rishni so'raganda, unga nima buyurildi?",
+   "opts": [
+    "To'rtta qush olishga",
+    "Daraxt ekishga",
+    "Tog'ga chiqishga",
+    "Qurbonlik qilishga"
+   ],
+   "ok": "A",
+   "x": "To'rtta qushni bo'laklab, har bo'lagini bir tog'ga qo'yib, ularni chaqirdi — ular yugurib keldi.",
+   "src": "Qur'on, Baqara surasi, 260-oyat"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Ibrohim alayhissalom inson qiyofasida kelgan farishtalarni tanimay, ularni nima bilan mehmon qildi?",
+   "opts": [
+    "Xurmo va sut bilan",
+    "Non va asal bilan",
+    "Qovurilgan buzoq bilan",
+    "Baliq bilan"
+   ],
+   "ok": "C",
+   "x": "U zot shoshilib qovurilgan buzoq keltirdilar. Mehmonlar qo'l uzatmagach, ularning farishta ekanini bildi.",
+   "src": "Qur'on, Hud surasi, 69–70-oyatlar"
+  }
+ ]
+}

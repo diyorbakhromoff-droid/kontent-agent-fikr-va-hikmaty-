@@ -1,0 +1,20 @@
+{
+ "reel": "reel082",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Moida surasi sirri — 2 ta savol",
+ "quiz": [
+  {
+   "key": "quron-042",
+   "ok": "B",
+   "src": "Qur'on, Moida surasi, 112-oyat"
+  },
+  {
+   "key": "anbiyo-099",
+   "ok": "B",
+   "src": "Qur'on, Moida surasi, 112–114-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

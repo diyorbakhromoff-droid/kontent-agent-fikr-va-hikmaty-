@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#F6A8C0",
+  "#FFFFFF",
+  "#481232"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on",
+   "q": "Qaysi surada «Bismillahir Rohmanir Rohim» ikki marta keladi?",
+   "opts": [
+    "Fotiha surasi",
+    "Naml surasi",
+    "Baqara surasi",
+    "Yosin surasi"
+   ],
+   "ok": "B",
+   "x": "Biri sura boshida, ikkinchisi esa Sulaymon alayhissalomning Saba malikasiga yozgan maktubi ichida.",
+   "src": "Qur'on, Naml surasi, 30-oyat"
+  }
+ ]
+}

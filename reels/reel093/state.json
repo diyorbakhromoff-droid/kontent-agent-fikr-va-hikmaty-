@@ -1,0 +1,20 @@
+{
+ "reel": "reel093",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Ikki qisqa sura — 2 ta savol",
+ "quiz": [
+  {
+   "key": "quron-058",
+   "ok": "D",
+   "src": "Qur'on, Masad surasi, 1-oyat"
+  },
+  {
+   "key": "quron-116",
+   "ok": "B",
+   "src": "Qur'on, Quraysh surasi, 2-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

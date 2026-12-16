@@ -1,0 +1,20 @@
+{
+ "reel": "reel081",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "pop",
+ "title": "Ibrohim mehmonlari — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-039",
+   "ok": "A",
+   "src": "Qur'on, Baqara surasi, 260-oyat"
+  },
+  {
+   "key": "anbiyo-040",
+   "ok": "C",
+   "src": "Qur'on, Hud surasi, 69–70-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

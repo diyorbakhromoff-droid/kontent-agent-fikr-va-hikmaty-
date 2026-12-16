@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#FFD36B",
+  "#FFFDF5",
+  "#3A2414"
+ ],
+ "banner": "Ikkinchisida ko'pchilik adashadi",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Sulaymon alayhissalomga qaysi jonzotlarning tili o'rgatilgan edi?",
+   "opts": [
+    "Baliqlarning",
+    "Qushlarning",
+    "Otlarning",
+    "Asalarilarning"
+   ],
+   "ok": "B",
+   "x": "U zot: «Ey odamlar, bizga qushlar tili o'rgatildi», dedilar.",
+   "src": "Qur'on, Naml surasi, 16-oyat"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Sulaymon alayhissalomga Saba malikasi haqidagi xabarni kim olib keldi?",
+   "opts": [
+    "Qarg'a",
+    "Kaptar",
+    "Burgut",
+    "Hudhud"
+   ],
+   "ok": "D",
+   "x": "Hudhud: «Sen bilmagan narsani bildim. Sabadan senga aniq xabar keltirdim», dedi.",
+   "src": "Qur'on, Naml surasi, 20–22-oyatlar"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#B9A8F7",
+  "#FFFFFF",
+  "#2B1A4E"
+ ],
+ "banner": "2/2 topsangiz — zo'rsiz!",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on",
+   "q": "«Moida» surasining nomi qanday ma'noni bildiradi?",
+   "opts": [
+    "Ayollar",
+    "Dasturxon",
+    "Chorva",
+    "Sigir"
+   ],
+   "ok": "B",
+   "x": "Moida — dasturxon. Sura nomi osmondan tushirilgan dasturxon qissasidan olingan.",
+   "src": "Qur'on, Moida surasi, 112-oyat"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Osmondan dasturxon tushirilishini kim so'ragan edi?",
+   "opts": [
+    "Muso qavmi",
+    "Iso alayhissalomning havoriylari",
+    "Nuh qavmi",
+    "Makka mushriklari"
+   ],
+   "ok": "B",
+   "x": "Havoriylar: «Ey Iso, Robbing bizga osmondan dasturxon tushira oladimi?» deyishdi. Iso alayhissalom duo qildi.",
+   "src": "Qur'on, Moida surasi, 112–114-oyatlar"
+  }
+ ]
+}

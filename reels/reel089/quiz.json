@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#F6A8C0",
+  "#FFFFFF",
+  "#481232"
+ ],
+ "banner": "2 ta savol — nechtasini topasiz?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on",
+   "q": "Qaysi sura metall nomi bilan atalgan?",
+   "opts": [
+    "Hadid surasi",
+    "Kahf surasi",
+    "Fil surasi",
+    "Naml surasi"
+   ],
+   "ok": "A",
+   "x": "Hadid — temir. Surada aytiladi: «Temirni ham tushirdik — unda kuchli quvvat va odamlar uchun manfaatlar bor.»",
+   "src": "Qur'on, Hadid surasi, 25-oyat"
+  },
+  {
+   "cat": "Qur'on",
+   "q": "«Ra'd» surasining nomi qanday ma'noni bildiradi?",
+   "opts": [
+    "Yomg'ir",
+    "Momaqaldiroq",
+    "Shamol",
+    "Chaqmoq"
+   ],
+   "ok": "B",
+   "x": "Ra'd — momaqaldiroq. Surada aytiladi: «Momaqaldiroq Unga hamd bilan tasbeh aytadi.»",
+   "src": "Qur'on, Ra'd surasi, 13-oyat"
+  }
+ ]
+}

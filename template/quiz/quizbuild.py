@@ -109,7 +109,7 @@ def osize(txt):
     n = len(txt)
     return 46 if n <= 22 else 42 if n <= 26 else 38 if n <= 30 else 34
 
-def auto_hook(cfg, theme, tk, find, L0toks):
+def auto_hook(cfg, theme, tk, find, L0toks, nq=2):
     """hook built from cfg['topic'] / cfg['hook_icon'] and token anchors in line 0"""
     def at(pred, default):
         try: return tk(0, find(0, pred))
@@ -120,10 +120,10 @@ def auto_hook(cfg, theme, tk, find, L0toks):
     it = A(t0, f'<div class="label">{html.escape(cfg.get("topic", "ISLOMIY TEST"))}</div>', 'stamp', style='top:330px', cls='cx', d='.35')
     it += A(t0 + .2, svg(ic, round(w * sc), round(h * sc), f'0 0 {w} {h}'), 'none', style='top:480px', cls='cx')
     t2 = at(lambda x: x in ('ikkita', 'ikki'), t0 + .8)
-    it += A(t2, '<div class="chip" style="font-size:52px"><span class="mg" style="font-size:74px">2</span> ta savol</div>', 'pop', style='top:850px', cls='cx')
+    it += A(t2, f'<div class="chip" style="font-size:52px"><span class="mg" style="font-size:74px">{nq}</span> ta savol</div>', 'pop', style='top:850px', cls='cx')
     t3 = at(lambda x: x.startswith('topsangiz') or x.startswith('ikkalasini'), None)
     if t3 is not None:
-        it += A(t3, '<div class="mg" style="font-size:230px;line-height:1">2/2</div>', 'pop', style='top:1010px', cls='cx')
+        it += A(t3, ('<div class="mg" style="font-size:230px;line-height:1">2/2</div>' if nq == 2 else '<div class="mg" style="font-size:170px;line-height:1">«TOPDIM»</div>'), 'pop', style='top:1010px', cls='cx')
         t4 = at(lambda x: x == 'izohga', t3 + .6)
         it += A(t4, '<div class="label">IZOHGA YOZING</div>', 'stamp', style='top:1290px', cls='cx', d='.35')
     else:
@@ -133,7 +133,13 @@ def auto_hook(cfg, theme, tk, find, L0toks):
 
 def build(rd):
     cfg = json.load(open(f'{rd}/quiz.json'))
-    theme = cfg.get('theme', 'metal'); TH = THEMES[theme]
+    theme = cfg.get('theme', 'metal')
+    if theme == 'pop':
+        pb, ps, pi = cfg['palette']
+        TH = dict(defs=solid_defs(pi, pi, pi, pi, ps, ps, .0, 0), layers='', bg=[pb],
+                  css=f':root{{--bg:{pb};--sf:{ps};--ink:{pi}}}')
+    else:
+        TH = THEMES[theme]
     L, kinds = parse(open(f'{rd}/voice.txt').read())
     W = json.load(open(f'{rd}/words.json'))['words']
     byl = {}
@@ -152,12 +158,12 @@ def build(rd):
     if 'hook' in cfg:
         items = ''.join(A(tk(0, it['k']), it['html'], it.get('a', 'pop'), style=f"top:{it['top']}px", cls='cx', d=it.get('d')) for it in cfg['hook'])
     else:
-        items = auto_hook(cfg, theme, tk, find, toks(L[0]))
+        items = auto_hook(cfg, theme, tk, find, toks(L[0]), len([k for k in kinds if k == 'q']))
     secs.append((s0, e0, items))
     # ---------- QUESTIONS ----------
     for n, li in enumerate(qi):
         q = cfg['q'][n]; ol, al = li + 1, li + 2
-        lt = toks(L[li]); qs = 2 if norm(lt[0]) in ('birinchi', 'ikkinchi') else 0
+        lt = toks(L[li]); qs = 2 if norm(lt[0]) in ('birinchi', 'ikkinchi') else 1 if norm(lt[0]) == 'savol' else 0
         t_q0, t_q1 = tk(li, qs), le(li)
         letters = [k for k, w in enumerate(toks(L[ol])) if norm(w) in ('a', 'be', 'se', 'de')]
         t_opt = [tk(ol, k) for k in letters]
@@ -169,7 +175,7 @@ def build(rd):
         ok = LET.index(q['ok'])
         t_swap = t_x0 - .15
         # question column
-        lab = f'{n+1}-SAVOL · {html.escape(q["cat"])}'
+        lab = (f'{n+1}-SAVOL · ' if len(qi) > 1 else 'SAVOL · ') + html.escape(q['cat'])
         col = rel(ls(li), f'<div class="label">{lab}</div>', 'left', style='align-self:flex-start')
         qic = ''
         if q.get('icon'):
@@ -226,10 +232,13 @@ def build(rd):
     # ---------- CTA ----------
     ix = {k: i for i, k in enumerate(kinds)}
     li = ix['score']; t = ls(li)
-    it = A(t, '<div class="card tape" style="width:900px;text-align:center;padding:40px"><div class="serif" style="font-size:66px;line-height:1.15">Nechtasini<br>topdingiz?</div></div>', 'pop', style='top:420px', cls='cx')
-    for j, s in enumerate(['0/2', '1/2', '2/2']):
-        cls = 'mg' if j == 2 else 'ms'
-        it += A(t + .5 + j * .25, f'<div class="chip" style="padding:26px 40px"><span class="{cls}" style="font-size:84px">{s}</span></div>', 'pop', style=f'left:{110 + j * 300}px;top:800px')
+    one = len(qi) == 1
+    it = A(t, f'<div class="card tape" style="width:900px;text-align:center;padding:40px"><div class="serif" style="font-size:66px;line-height:1.15">{"Topdingizmi?" if one else "Nechtasini<br>topdingiz?"}</div></div>', 'pop', style='top:420px', cls='cx')
+    opts_sc = ['TOPDIM', 'TOPOLMADIM'] if one else ['0/2', '1/2', '2/2']
+    for j, s_ in enumerate(opts_sc):
+        cls = 'mg' if j == len(opts_sc) - 1 and not one or (one and j == 0) else 'ms'
+        x = (110 + j * 300) if not one else (90 + j * 450)
+        it += A(t + .5 + j * .25, f'<div class="chip" style="padding:26px 40px"><span class="{cls}" style="font-size:{84 if not one else 54}px">{s_}</span></div>', 'pop', style=f'left:{x}px;top:800px')
     it += A(tk(li, find(li, lambda x: x == 'izohda')), '<div class="label">IZOHDA YOZING</div>', 'stamp', style='top:1080px', cls='cx', d='.35')
     secs.append((t - .2, le(li) + .3, it))
     li = ix['app']; t = ls(li)
@@ -239,13 +248,19 @@ def build(rd):
     else:
         it = A(t, '<div class="caps" style="font-size:30px;text-align:center">Ilovada</div>', 'fade', style='top:300px', cls='cx')
         it += A(t + .2, '<div class="mg" style="font-size:96px;line-height:1;white-space:nowrap">ZIKR MARAFONI</div>', 'pop', style='top:350px', cls='cx')
-    tiles = [('beshta', '5', 'ta yangi savol<br>har kuni ertalab', 'mg'), ("o'n", '+10', 'ball har<br>to\'g\'ri javobga', 'mg'),
+    if theme == 'pop':
+        rows = [('beshta', 'Har kuni 5 ta yangi savol'), ("o'n", "To'g'ri javobga +10 ball"), ('reytingda', 'Yaqinlaringiz bilan reyting'), ("to'qqiz", "9 mavzu · 2000+ savol")]
+        for j, (wd, txt) in enumerate(rows):
+            it += A(T_(wd), f'<div class="row"><span class="dot">{j+1}</span>{txt}</div>', 'left', style=f'left:90px;top:{560 + j * 190}px')
+        secs.append((t - .2, le(li) + .3, it))
+    tiles = [] if theme == 'pop' else [('beshta', '5', 'ta yangi savol<br>har kuni ertalab', 'mg'), ("o'n", '+10', 'ball har<br>to\'g\'ri javobga', 'mg'),
              ('reytingda', 'TOP', 'reytingda<br>yaqinlaringiz bilan', 'ms'), ("to'qqiz", '9', 'mavzu bo\'yicha<br>savollar', 'ms')]
     for j, (wd, big, cap, cls) in enumerate(tiles):
         x, y = 70 + (j % 2) * 480, 560 + (j // 2) * 380
         it += A(T_(wd), f'<div class="stat"><div class="{cls}" style="font-size:130px;line-height:1">{big}</div><div class="scap">{cap}</div></div>', 'pop', style=f'left:{x}px;top:{y}px')
-    it += A(T_('ikki'), '<div class="chip" style="font-size:44px"><span class="mc" style="font-size:72px">2000+</span> savol bazasi</div>', 'pop', style='top:1340px', cls='cx')
-    secs.append((t - .2, le(li) + .3, it))
+    if theme != 'pop':
+        it += A(T_('ikki'), '<div class="chip" style="font-size:44px"><span class="mc" style="font-size:72px">2000+</span> savol bazasi</div>', 'pop', style='top:1340px', cls='cx')
+        secs.append((t - .2, le(li) + .3, it))
     li = ix['join']; t = ls(li)
     plus = FC(150, 150, 130, t, DARK if theme != 'app' else G, 'pop') + P(circ(150, 150, 130), t, G, 9, .6) + TX(150, 205, '+', t + .3, G if theme != 'app' else DARK, 210)
     it = A(t, svg(plus, 300, 300), 'none', style='top:380px', cls='cx')
@@ -270,7 +285,7 @@ def build(rd):
     ban = f'<div id="banner" data-s="0" data-e="{end:.2f}">{html.escape(cfg["banner"])}</div>'
     page = ('<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="quiz.css">'
             '<script src="words.js"></script><script src="engine.js"></script><style>svg .a{transform-box:fill-box;transform-origin:center}'
-            '.ripple{transform-origin:center}</style>'
+            '.ripple{transform-origin:center}' + TH.get('css', '') + '</style>'
             '</head><body><div id="stage">' + TH['defs'] + bgl + TH['layers'] + ban + sc +
             f'<div id="sub" data-hide="{end:.2f}"><div id="subbox"></div></div></div><script src="fx.js"></script><script>window.render(0)</script></body></html>')
     open(f'{rd}/index.html', 'w').write(page)

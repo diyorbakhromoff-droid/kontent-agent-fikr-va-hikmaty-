@@ -1,0 +1,39 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#8FDDB8",
+  "#FFFFFF",
+  "#0F3D36"
+ ],
+ "banner": "Ikkinchisida ko'pchilik adashadi",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on",
+   "q": "Masad surasida Payg'ambarimizning qaysi amakisi haqida so'z boradi?",
+   "opts": [
+    "Abu Tolib",
+    "Abbos",
+    "Hamza",
+    "Abu Lahab"
+   ],
+   "ok": "D",
+   "x": "Sura «Abu Lahabning ikki qo'li qurisin» deb boshlanadi. U Payg'ambarimizga eng ko'p ozor bergan amakisi edi.",
+   "src": "Qur'on, Masad surasi, 1-oyat"
+  },
+  {
+   "cat": "Qur'on",
+   "q": "Qaysi surada Qurayshning qishki va yozgi savdo safarlari eslatiladi?",
+   "opts": [
+    "Fil surasi",
+    "Quraysh surasi",
+    "Kavsar surasi",
+    "Asr surasi"
+   ],
+   "ok": "B",
+   "x": "Alloh ularga qish va yoz safarlarini oson qilib qo'ygan, ochlikdan to'ydirib, qo'rquvdan omon qilgan edi.",
+   "src": "Qur'on, Quraysh surasi, 2-oyat"
+  }
+ ]
+}
