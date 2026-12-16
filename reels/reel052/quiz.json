@@ -1,0 +1,36 @@
+{
+ "theme": "milky",
+ "banner": "Yusuf qissasini bilasizmi?",
+ "topic": "YUSUF QISSASI",
+ "hook_icon": "stars11",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "icon": "stars11",
+   "q": "Yusuf alayhissalom bolaligida bir tush ko'rdi. U tushida nimani ko'rdi?",
+   "opts": [
+    "Osmondan tushgan dasturxon",
+    "11 yulduz, quyosh va oy",
+    "Ikkiga bo'lingan dengiz",
+    "Tog' ustida yongan olov"
+   ],
+   "ok": "B",
+   "x": "Ularning hammasi unga sajda qilayotgan edi. Otasi Ya'qub alayhissalom: «Tushingni akalaringga aytma», dedi. Yillar o'tib, bu tush Misrda ro'yobga chiqdi.",
+   "src": "Qur'on, Yusuf surasi, 4–5-oyatlar"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "icon": "wheat",
+   "q": "Misr podshohi tush ko'rdi: yettita semiz sigirni nimadir yeyayotgan edi. Ularni nima yeyayotgan edi?",
+   "opts": [
+    "Yetti och bo'ri",
+    "Yetti katta ilon",
+    "Yetti qora qush",
+    "Yetti oriq sigir"
+   ],
+   "ok": "D",
+   "x": "Yusuf alayhissalom buni shunday ta'bir qildi: yetti yil mo'l hosil bo'ladi, keyin yetti yil qahatchilik keladi. Qush esa boshqa tushda — zindondagi yigitning tushida edi.",
+   "src": "Qur'on, Yusuf surasi, 43–49-oyatlar"
+  }
+ ]
+}

@@ -33,6 +33,7 @@
       case 'stamp': op=clamp(p*3); sc=1+ (1-easeOutCubic(p))*0.9; break;
       case 'drop': op=clamp(p*3); ty=-(1-easeOutBack(p))*120; break;
       case 'none': op=1; break;
+      case 'ripple': op=(t<el.t)?0:Math.max(0,1-p); sc=1+easeOutCubic(p)*9; break;
     }
     if(t<el.t) op=0;
     if(el.o!==null){ const q=clamp((t-el.o)/.3); op*=1-q; sc*=1-.12*q; }

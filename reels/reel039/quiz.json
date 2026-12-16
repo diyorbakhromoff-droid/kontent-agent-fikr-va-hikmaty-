@@ -1,34 +1,5 @@
 {
  "banner": "2 ta savol — nechtasini topasiz?",
- "hook": [
-  {
-   "k": 0,
-   "top": 380,
-   "html": "<div class=\"chip\" style=\"font-size:52px\"><span class=\"mg\" style=\"font-size:70px\">2</span> ta savol</div>"
-  },
-  {
-   "k": 2,
-   "top": 560,
-   "html": "<div class=\"card tape\" style=\"width:900px;text-align:center;padding:34px\"><div class=\"serif\" style=\"font-size:54px\">Birinchisi oson ko'rinadi…</div></div>"
-  },
-  {
-   "k": 5,
-   "top": 800,
-   "a": "stamp",
-   "d": ".35",
-   "html": "<div class=\"stamp\" style=\"border-color:#EE9A6A;box-shadow:0 0 30px rgba(238,154,106,.3)\"><span class=\"t-terra\">TUZOQ BOR!</span></div>"
-  },
-  {
-   "k": 9,
-   "top": 1010,
-   "html": "<div class=\"mg\" style=\"font-size:240px;line-height:1\">2/2</div>"
-  },
-  {
-   "k": 11,
-   "top": 1290,
-   "html": "<div class=\"label\">IZOHGA YOZING</div>"
-  }
- ],
  "q": [
   {
    "cat": "Qur'on",
@@ -41,7 +12,8 @@
    ],
    "ok": "C",
    "x": "Ko'pchilik Abu Bakr deydi — mana tuzoq! Abu Bakr Qur'onda bor, lekin ismi aytilmay, g'ordagi «ikki kishining biri» deb keladi (Tavba, 40). Ismi ochiq aytilgan yagona sahobiy — Zayd.",
-   "src": "Qur'on, Ahzob surasi, 37-oyat"
+   "src": "Qur'on, Ahzob surasi, 37-oyat",
+   "icon": "book"
   },
   {
    "cat": "Hadis",
@@ -54,7 +26,11 @@
    ],
    "ok": "D",
    "x": "99 bo'lagini Alloh O'z huzurida saqlagan. Yer yuzidagi butun mehr — onaning bolasiga mehri ham, otning bolasini bosib olmaslik uchun tuyog'ini ko'tarishi ham — o'sha bitta bo'lakdan. Qiyomatda esa 100 tasi ham to'liq bo'ladi.",
-   "src": "Sahih Buxoriy, Sahih Muslim"
+   "src": "Sahih Buxoriy, Sahih Muslim",
+   "icon": "heart"
   }
- ]
+ ],
+ "theme": "milky",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q"
 }

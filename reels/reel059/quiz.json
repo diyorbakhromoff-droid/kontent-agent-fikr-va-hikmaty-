@@ -1,0 +1,36 @@
+{
+ "theme": "app",
+ "banner": "Javob oson ko'rinadi… lekin",
+ "topic": "SURALAR NOMLARI",
+ "hook_icon": "web",
+ "q": [
+  {
+   "cat": "Qur'on",
+   "icon": "web",
+   "q": "Qur'ondagi qaysi sura o'rgimchak nomi bilan atalgan?",
+   "opts": [
+    "Naml",
+    "Nahl",
+    "Ankabut",
+    "Fil"
+   ],
+   "ok": "C",
+   "x": "Ankabut — o'rgimchak. Naml — chumoli, Nahl esa asalari. Surada aytiladi: «Uylarning eng zaifi — o'rgimchak uyidir.»",
+   "src": "Qur'on, Ankabut surasi, 41-oyat"
+  },
+  {
+   "cat": "Qur'on",
+   "icon": "fig",
+   "q": "Tiyn surasi qaysi meva nomi bilan atalgan?",
+   "opts": [
+    "Anjir",
+    "Zaytun",
+    "Xurmo",
+    "Anor"
+   ],
+   "ok": "A",
+   "x": "Tiyn — anjir. Sura «Anjir va zaytunga qasam» deb boshlanadi — shuning uchun ko'pchilik zaytun deb adashadi.",
+   "src": "Qur'on, Tiyn surasi, 1-oyat"
+  }
+ ]
+}

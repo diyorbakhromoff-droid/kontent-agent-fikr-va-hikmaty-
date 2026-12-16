@@ -1,0 +1,20 @@
+{
+ "reel": "reel060",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "app",
+ "title": "Vahiy va hijrat — 2 ta savol",
+ "quiz": [
+  {
+   "key": "siyrat-019",
+   "ok": "D",
+   "src": "Sahih Buxoriy; Alaq surasi, 1-oyat"
+  },
+  {
+   "key": "siyrat-118",
+   "ok": "B",
+   "src": "Sahih Buxoriy"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

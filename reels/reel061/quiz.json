@@ -1,0 +1,36 @@
+{
+ "theme": "app",
+ "banner": "Ikkinchi javob o'ylantirib qo'yadi",
+ "topic": "MUSO QISSASI",
+ "hook_icon": "staff",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "icon": "sandal",
+   "q": "Muqaddas Tuvo vodiysida Alloh Muso alayhissalomga birinchi bo'lib nima qilishni buyurdi?",
+   "opts": [
+    "Tahorat olishni",
+    "Kavushini yechishni",
+    "Qurbonlik qilishni",
+    "Olovni o'chirishni"
+   ],
+   "ok": "B",
+   "x": "Alloh dedi: «Men sening Robbingman, kavushingni yech. Sen muqaddas Tuvo vodiysidasan.»",
+   "src": "Qur'on, Toha surasi, 11–12-oyatlar"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "icon": "ship",
+   "q": "Muso alayhissalom bir solih banda bilan kemaga chiqdi. U kemani teshib qo'ydi. Nima uchun?",
+   "opts": [
+    "Kema eskirib qolgandi",
+    "Musoni sinash uchun",
+    "Kemadagilar kofir edi",
+    "Podshoh tortib olmasin deb"
+   ],
+   "ok": "D",
+   "x": "Kema dengizda ishlaydigan kambag'allarniki edi. Oldinda har bir butun kemani tortib oladigan podshoh bor edi — nuqsonli kemaga u tegmasdi. Ko'ringan zarar ortida yaxshilik bor edi.",
+   "src": "Qur'on, Kahf surasi, 71 va 79-oyatlar"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "reel": "reel054",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "milky",
+ "title": "Baliq qornidagi payg'ambar — 2 ta savol",
+ "quiz": [
+  {
+   "key": "duo-074",
+   "ok": "C",
+   "src": "Qur'on, Anbiyo surasi, 87–88-oyatlar"
+  },
+  {
+   "key": "anbiyo-088",
+   "ok": "D",
+   "src": "Qur'on, Soffot surasi, 145–146-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

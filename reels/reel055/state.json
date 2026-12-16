@@ -1,0 +1,20 @@
+{
+ "reel": "reel055",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "milky",
+ "title": "Olovga tashlangan payg'ambar — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-034",
+   "ok": "A",
+   "src": "Qur'on, Anbiyo surasi, 68–69-oyatlar"
+  },
+  {
+   "key": "duo-027",
+   "ok": "C",
+   "src": "Sahih Buxoriy"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

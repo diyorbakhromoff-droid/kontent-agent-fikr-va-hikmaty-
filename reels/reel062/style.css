@@ -1,0 +1,31 @@
+/* APP theme — 3 colours only: teal #0E5E57, white #FFFFFF, sun #FFD25A */
+@font-face{font-family:Nunito;font-weight:700;src:url(fonts/nunito-latin-700-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:800;src:url(fonts/nunito-latin-800-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:900;src:url(fonts/nunito-latin-900-normal.woff2)}
+@font-face{font-family:Amiri;font-weight:700;src:url(fonts/amiri-arabic-700-normal.woff2)}
+:root{--teal:#0E5E57;--white:#FFFFFF;--sun:#FFD25A}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--teal)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Nunito,sans-serif;color:var(--white);background:var(--teal)}
+.bg{position:absolute;inset:0;opacity:0}
+#pat{position:absolute;inset:-200px;pointer-events:none;opacity:.07;
+  background-image:radial-gradient(circle,#FFFFFF 3px,rgba(255,255,255,0) 3.5px);background-size:54px 54px}
+.blob{position:absolute;border-radius:50%;background:var(--white);opacity:.05;pointer-events:none}
+.scene{position:absolute;inset:0;opacity:0}
+.a{position:absolute;will-change:transform,opacity}
+.cx{left:50%;transform:translateX(-50%)}
+#banner{position:absolute;top:140px;left:50%;width:max-content;max-width:900px;background:var(--sun);color:var(--teal);
+  font:900 30px/1.2 Nunito;padding:14px 30px;border-radius:40px;opacity:0}
+.card{position:relative;background:var(--white);color:var(--teal);border-radius:36px;padding:40px 46px}
+.serif{font-family:Nunito,sans-serif;font-weight:900;letter-spacing:-.5px}
+.t-terra,.t-gold,.t-green{color:var(--sun)}
+.label{white-space:nowrap;background:var(--sun);color:var(--teal);font:900 36px/1 Nunito;padding:18px 30px;border-radius:40px}
+.chip{white-space:nowrap;background:var(--white);color:var(--teal);font:900 42px/1 Nunito;padding:24px 36px;border-radius:60px;display:flex;align-items:center;gap:18px}
+.caps{font:900 26px/1 Nunito;letter-spacing:3px;text-transform:uppercase;color:var(--sun)}
+.stamp{white-space:nowrap;border:7px solid var(--sun);color:var(--sun);font:900 88px/1 Nunito;padding:16px 40px;border-radius:60px}
+.rv:not(.on){opacity:.28}
+#sub{position:absolute;top:1660px;left:50%;transform:translateX(-50%);opacity:0}
+#subbox{position:relative;background:var(--white);padding:20px 36px;border-radius:50px;font:900 46px/1.15 Nunito;white-space:nowrap}
+#subbox span{color:var(--teal)}
+#subbox span.up{opacity:.3}
+#subbox span.cur{color:var(--teal);box-shadow:inset 0 -14px 0 var(--sun)}

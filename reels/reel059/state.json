@@ -1,0 +1,20 @@
+{
+ "reel": "reel059",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "app",
+ "title": "Suralar nomlari — 2 ta savol",
+ "quiz": [
+  {
+   "key": "quron-243",
+   "ok": "C",
+   "src": "Qur'on, Ankabut surasi, 41-oyat"
+  },
+  {
+   "key": "quron-107",
+   "ok": "A",
+   "src": "Qur'on, Tiyn surasi, 1-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

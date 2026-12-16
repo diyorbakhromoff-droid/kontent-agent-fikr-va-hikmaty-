@@ -1,0 +1,20 @@
+{
+ "reel": "reel058",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "milky",
+ "title": "Qur'on rekordlari — 2 ta savol",
+ "quiz": [
+  {
+   "key": "ramazon-008",
+   "ok": "D",
+   "src": "Qur'on, Baqara surasi, 185-oyat"
+  },
+  {
+   "key": "quron-033",
+   "ok": "B",
+   "src": "Qur'on, Baqara surasi, 282-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

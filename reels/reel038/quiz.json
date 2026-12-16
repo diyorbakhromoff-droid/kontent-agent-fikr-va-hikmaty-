@@ -1,29 +1,5 @@
 {
  "banner": "Islomiy bilimingizni tekshiring!",
- "hook": [
-  {
-   "k": 0,
-   "top": 420,
-   "a": "stamp",
-   "d": ".35",
-   "html": "<div class=\"stamp\"><span class=\"t-gold\">ISLOMIY TEST</span></div>"
-  },
-  {
-   "k": 1,
-   "top": 600,
-   "html": "<div class=\"mg\" style=\"font-size:400px;line-height:1\">?</div>"
-  },
-  {
-   "k": 5,
-   "top": 1060,
-   "html": "<div class=\"chip\" style=\"font-size:52px\"><span class=\"mg\" style=\"font-size:70px\">2</span> ta savol</div>"
-  },
-  {
-   "k": 7,
-   "top": 1220,
-   "html": "<div class=\"label\">JAVOBNI O'YLAB TURING</div>"
-  }
- ],
  "q": [
   {
    "cat": "Sahobalar hayotidan",
@@ -36,7 +12,8 @@
    ],
    "ok": "A",
    "x": "Ummu Sulaym — Anas ibn Molikning onasi. Tobein Sobit Bunoniy: «Ummu Sulaymning mahridan ulug'roq mahrni eshitmadim — u Islom edi», degan.",
-   "src": "Sunan Nasoiy"
+   "src": "Sunan Nasoiy",
+   "icon": "heart"
   },
   {
    "cat": "Payg'ambarimiz hayotidan",
@@ -49,7 +26,11 @@
    ],
    "ok": "D",
    "x": "Payg'ambarimiz aytdilar: «Quraysh meni yolg'onchiga chiqarganda, Alloh Baytul Maqdisni ko'zim oldiga keltirdi. Men unga qarab, belgilarini aytib berdim.»",
-   "src": "Sahih Buxoriy, Sahih Muslim"
+   "src": "Sahih Buxoriy, Sahih Muslim",
+   "icon": "dome"
   }
- ]
+ ],
+ "theme": "milky",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q"
 }

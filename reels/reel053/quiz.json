@@ -1,0 +1,36 @@
+{
+ "theme": "milky",
+ "banner": "Bu savollarni hamma ham topolmaydi",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "paw",
+ "q": [
+  {
+   "cat": "Qur'on",
+   "icon": "cave",
+   "q": "Kahf surasida g'or egalari bilan birga qaysi jonivor bo'lgani aytilgan?",
+   "opts": [
+    "Mushuk",
+    "Ot",
+    "It",
+    "Tuya"
+   ],
+   "ok": "C",
+   "x": "Oyatda aytiladi: «Itlari esa g'or og'zida oldingi oyoqlarini yozib yotardi.» Alloh ularni ham, itlarini ham uzoq yillar uxlatib qo'ydi.",
+   "src": "Qur'on, Kahf surasi, 18-oyat"
+  },
+  {
+   "cat": "Hadis",
+   "icon": "drop",
+   "q": "Bir kishi chanqagan itni ko'rdi. Quduqqa tushib, mahsisiga suv to'ldirdi va itni sug'ordi. Payg'ambarimiz bu kishi haqida nima dedilar?",
+   "opts": [
+    "Bu amali befoyda bo'ldi",
+    "Alloh uni mag'firat qildi",
+    "Uning ishi makruh edi",
+    "Unga savob yozilmadi"
+   ],
+   "ok": "B",
+   "x": "Sahobalar so'rashdi: «Hayvonlarga qilgan yaxshiligimiz uchun ham ajr bormi?» U zot: «Har bir tirik jonga qilingan yaxshilikda ajr bor», dedilar.",
+   "src": "Sahih Buxoriy"
+  }
+ ]
+}

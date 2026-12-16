@@ -1,0 +1,36 @@
+{
+ "theme": "milky",
+ "banner": "Nuh qissasini qanchalik bilasiz?",
+ "topic": "NUH QISSASI",
+ "hook_icon": "ship",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "icon": "ship",
+   "q": "Nuh alayhissalomning yaqinlaridan biri kemaga chiqmadi va g'arq bo'ldi. U kim edi?",
+   "opts": [
+    "Otasi",
+    "O'g'li",
+    "Akasi",
+    "Nabirasi"
+   ],
+   "ok": "B",
+   "x": "O'g'li: «Meni suvdan saqlaydigan tog'ga chiqib olaman», dedi. Lekin to'lqin uni g'arq qildi. Najot nasab bilan emas, iymon bilan.",
+   "src": "Qur'on, Hud surasi, 42–43-oyatlar"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "icon": "mountain",
+   "q": "To'fon tugagach, Nuh alayhissalomning kemasi qayerda to'xtadi?",
+   "opts": [
+    "Tur tog'i",
+    "Uhud tog'i",
+    "Arafot tog'i",
+    "Judiy tog'i"
+   ],
+   "ok": "D",
+   "x": "«Ey yer, suvingni yut! Ey osmon, to'xta!» deyildi. Suv tortildi va kema Judiy tog'i ustida qaror topdi.",
+   "src": "Qur'on, Hud surasi, 44-oyat"
+  }
+ ]
+}

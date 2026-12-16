@@ -1,0 +1,20 @@
+{
+ "reel": "reel057",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "milky",
+ "title": "Qur'ondagi yagona ayol ismi va beshikdagi mo'jiza — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-093",
+   "ok": "C",
+   "src": "Qur'on, Oli Imron 42; Maryam surasi"
+  },
+  {
+   "key": "anbiyo-094",
+   "ok": "A",
+   "src": "Qur'on, Maryam surasi, 29–30-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

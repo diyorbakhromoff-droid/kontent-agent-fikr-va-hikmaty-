@@ -1,0 +1,36 @@
+{
+ "theme": "app",
+ "banner": "Ikkinchisini kam odam biladi",
+ "topic": "SIYRAT",
+ "hook_icon": "cave",
+ "q": [
+  {
+   "cat": "Siyrat",
+   "icon": "book",
+   "q": "Hiro g'orida Jabroil alayhissalom Payg'ambarimizga aytgan birinchi so'z qaysi edi?",
+   "opts": [
+    "«Qum» — Tur",
+    "«Qul» — Ayt",
+    "«Sabbih» — Tasbeh ayt",
+    "«Iqro» — O'qi"
+   ],
+   "ok": "D",
+   "x": "Birinchi nozil bo'lgan oyat: «Yaratgan Robbing nomi bilan o'qi!» Islom «o'qi» degan so'z bilan boshlangan.",
+   "src": "Sahih Buxoriy; Alaq surasi, 1-oyat"
+  },
+  {
+   "cat": "Siyrat",
+   "icon": "cave",
+   "q": "Hijrat yo'lida Payg'ambarimiz va Abu Bakr Savr g'orida necha kecha yashirinib turdilar?",
+   "opts": [
+    "Bir kecha",
+    "Uch kecha",
+    "Yetti kecha",
+    "O'n kecha"
+   ],
+   "ok": "B",
+   "x": "Oisha onamiz aytadi: ikkovlari g'orda uch kecha yashirindilar. Abu Bakrning o'g'li Abdulloh har kecha kelib, Makkadagi xabarlarni yetkazib turdi.",
+   "src": "Sahih Buxoriy"
+  }
+ ]
+}

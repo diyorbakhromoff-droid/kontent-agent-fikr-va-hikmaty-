@@ -1,0 +1,36 @@
+{
+ "theme": "app",
+ "banner": "Javoblar kutilmagan bo'ladi",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "mountain",
+ "q": [
+  {
+   "cat": "Sahobalar",
+   "icon": "mountain",
+   "q": "Payg'ambarimiz Abu Bakr, Umar va Usmon bilan tog'ga chiqdilar. Tog' silkindi: «Sobit bo'l, ustingda payg'ambar, siddiq va ikki shahid bor». Bu qaysi tog'?",
+   "opts": [
+    "Hiro tog'i",
+    "Savr tog'i",
+    "Uhud tog'i",
+    "Arafot tog'i"
+   ],
+   "ok": "C",
+   "x": "Bu Uhud tog'i edi. Hadisda Umar va Usmonning shahid bo'lishi oldindan aytilgan — ikkovi ham keyin shahid bo'ldi.",
+   "src": "Sahih Buxoriy"
+  },
+  {
+   "cat": "Hadis",
+   "icon": "minaret",
+   "q": "Hadisga ko'ra, qiyomat kuni kimlar odamlarning eng uzun bo'yinlisi bo'ladi?",
+   "opts": [
+    "Muazzinlar",
+    "Imomlar",
+    "Shahidlar",
+    "Hofizlar"
+   ],
+   "ok": "A",
+   "x": "Payg'ambarimiz aytdilar: «Muazzinlar qiyomat kuni odamlarning eng uzun bo'yinlisi bo'ladi.» Ulamolar buni ularning sharafi va savobi ko'pligiga yo'ygan.",
+   "src": "Sahih Muslim"
+  }
+ ]
+}

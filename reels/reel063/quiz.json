@@ -1,0 +1,36 @@
+{
+ "theme": "app",
+ "banner": "Ikkinchisi juda nozik savol",
+ "topic": "MO'JIZALAR",
+ "hook_icon": "moon_split",
+ "q": [
+  {
+   "cat": "Siyrat",
+   "icon": "moon_split",
+   "q": "Makka mushriklari mo'jiza so'radi. Qamar surasida zikr qilingan qaysi mo'jiza ko'rsatildi?",
+   "opts": [
+    "Quyosh to'xtab qoldi",
+    "Tog' joyidan siljidi",
+    "Toshdan tuya chiqdi",
+    "Oy ikkiga bo'lindi"
+   ],
+   "ok": "D",
+   "x": "Anas aytadi: Makka ahli mo'jiza so'radi va ularga oy ikki bo'lak bo'lib ko'rsatildi. Qamar surasi «Qiyomat yaqinlashdi va oy bo'lindi» oyati bilan boshlanadi.",
+   "src": "Sahih Buxoriy, Sahih Muslim"
+  },
+  {
+   "cat": "Siyrat",
+   "icon": "camel",
+   "q": "Hudaybiya yaqinida Payg'ambarimizning tuyalari Qasvo cho'kib qoldi. Odamlar: «O'jarlik qildi», deyishdi. U zot nima dedilar?",
+   "opts": [
+    "«U charchadi, dam olsin»",
+    "«Filni to'xtatgan Zot to'xtatdi»",
+    "«Shu yerda chodir tikinglar»",
+    "«Boshqa tuyaga o'tiramiz»"
+   ],
+   "ok": "B",
+   "x": "U zot: «Qasvo o'jarlik qilmadi, bu uning odati emas. Uni filni to'xtatgan Zot to'xtatdi», dedilar. Ya'ni Makkaga urush bilan kirish o'sha kuni Alloh tomonidan to'xtatilgan edi.",
+   "src": "Sahih Buxoriy"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "theme": "milky",
+ "banner": "Birinchisini hamma biladi. Ikkinchisini-chi?",
+ "topic": "IBROHIM QISSASI",
+ "hook_icon": "flame",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "icon": "flame",
+   "q": "Ibrohim alayhissalomni ulkan olovga tashlashdi. Shunda nima bo'ldi?",
+   "opts": [
+    "Olov salqin va omon bo'ldi",
+    "Yomg'ir olovni o'chirdi",
+    "Shamol olovni sochdi",
+    "Yer olovni yutdi"
+   ],
+   "ok": "A",
+   "x": "Alloh buyurdi: «Ey olov, Ibrohimga salqin va salomat bo'l!» Olov uni kuydirmadi.",
+   "src": "Qur'on, Anbiyo surasi, 68–69-oyatlar"
+  },
+  {
+   "cat": "Zikr",
+   "icon": "bubble",
+   "q": "Ibrohim alayhissalom olovga tashlanayotganda bitta kalimani aytdi. Qaysi kalimani?",
+   "opts": [
+    "Subhanallohi va bihamdihi",
+    "Alhamdulillahi Robbil alamin",
+    "Hasbunallohu va ni'mal vakil",
+    "Astag'firulloh va atubu ilayh"
+   ],
+   "ok": "C",
+   "x": "Ma'nosi: «Alloh bizga kifoya, U qanday yaxshi vakil!» Ibn Abbos aytadi: bu kalimani Ibrohim alayhissalom olovga tashlanganda aytgan.",
+   "src": "Sahih Buxoriy"
+  }
+ ]
+}

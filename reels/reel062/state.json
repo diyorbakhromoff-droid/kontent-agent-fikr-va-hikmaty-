@@ -1,0 +1,20 @@
+{
+ "reel": "reel062",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "app",
+ "title": "Silkingan tog' va uzun bo'yinlilar — 2 ta savol",
+ "quiz": [
+  {
+   "key": "sahoba-175",
+   "ok": "C",
+   "src": "Sahih Buxoriy"
+  },
+  {
+   "key": "namoz-183",
+   "ok": "A",
+   "src": "Sahih Muslim"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

@@ -1,0 +1,36 @@
+{
+ "theme": "milky",
+ "banner": "Ikkinchisini juda kam odam biladi",
+ "topic": "YUNUS QISSASI",
+ "hook_icon": "fish",
+ "q": [
+  {
+   "cat": "Duo",
+   "icon": "fish",
+   "q": "Yunus alayhissalom baliq qornidagi zulmatlarda qaysi duoni qildi?",
+   "opts": [
+    "Subhanallohi va bihamdihi",
+    "Hasbunallohu va ni'mal vakil",
+    "La ilaha illa anta subhanaka…",
+    "Robbana atina fid-dunya…"
+   ],
+   "ok": "C",
+   "x": "To'liq matni: «La ilaha illa anta, subhanaka, inni kuntu minaz-zolimin.» Alloh uning duosini qabul qilib, g'amdan qutqardi.",
+   "src": "Qur'on, Anbiyo surasi, 87–88-oyatlar"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "icon": "leaf",
+   "q": "Baliq Yunus alayhissalomni sohilga chiqarib tashladi, u bemor holda edi. Alloh uning ustida qanday o'simlik o'stirdi?",
+   "opts": [
+    "Xurmo daraxti",
+    "Zaytun daraxti",
+    "Anjir daraxti",
+    "Yaqtin o'simligi"
+   ],
+   "ok": "D",
+   "x": "Oyatda «yaqtin» deyilgan. Ko'p mufassirlar uni qovoq deb tafsir qilgan — keng barglari uni soyada saqladi.",
+   "src": "Qur'on, Soffot surasi, 145–146-oyatlar"
+  }
+ ]
+}

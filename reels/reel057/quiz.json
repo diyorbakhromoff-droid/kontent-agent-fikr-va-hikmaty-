@@ -1,0 +1,36 @@
+{
+ "theme": "milky",
+ "banner": "Birinchi savolda tuzoq bor!",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "palm",
+ "q": [
+  {
+   "cat": "Qur'on",
+   "icon": "palm",
+   "q": "Qur'onda ismi ochiq aytilgan yagona ayol kim?",
+   "opts": [
+    "Havvo onamiz",
+    "Hojar onamiz",
+    "Maryam onamiz",
+    "Osiyo onamiz"
+   ],
+   "ok": "C",
+   "x": "Ko'pchilik Havvo deydi — lekin Qur'onda Havvo onamizning ismi aytilmagan. Ayollardan faqat Maryamning ismi keladi, bir sura esa uning nomi bilan atalgan.",
+   "src": "Qur'on, Oli Imron 42; Maryam surasi"
+  },
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "icon": "cradle",
+   "q": "Iso alayhissalom beshikdagi go'dak ekan gapirdi. Uning birinchi so'zi qanday edi?",
+   "opts": [
+    "«Men Allohning bandasiman»",
+    "«Men Isroil podshohiman»",
+    "«Onamni tinch qo'yinglar»",
+    "«Men bir farishtaman»"
+   ],
+   "ok": "A",
+   "x": "U zot: «Men Allohning bandasiman. U menga Kitob berdi va meni payg'ambar qildi», dedilar. Birinchi so'zidayoq o'zining banda ekanini aytdi.",
+   "src": "Qur'on, Maryam surasi, 29–30-oyatlar"
+  }
+ ]
+}

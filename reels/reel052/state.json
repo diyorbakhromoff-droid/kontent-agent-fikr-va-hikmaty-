@@ -1,0 +1,20 @@
+{
+ "reel": "reel052",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "milky",
+ "title": "Yusuf qissasini bilasizmi? — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-048",
+   "ok": "B",
+   "src": "Qur'on, Yusuf surasi, 4–5-oyatlar"
+  },
+  {
+   "key": "anbiyo-051",
+   "ok": "D",
+   "src": "Qur'on, Yusuf surasi, 43–49-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

@@ -1,0 +1,20 @@
+{
+ "reel": "reel056",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "milky",
+ "title": "To'fon va kema — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-024",
+   "ok": "B",
+   "src": "Qur'on, Hud surasi, 42–43-oyatlar"
+  },
+  {
+   "key": "anbiyo-023",
+   "ok": "D",
+   "src": "Qur'on, Hud surasi, 44-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

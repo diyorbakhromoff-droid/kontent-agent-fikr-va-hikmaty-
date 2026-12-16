@@ -1,0 +1,20 @@
+{
+ "reel": "reel053",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "milky",
+ "title": "Qur'on va hadisdagi it — 2 ta savol",
+ "quiz": [
+  {
+   "key": "quron-196",
+   "ok": "C",
+   "src": "Qur'on, Kahf surasi, 18-oyat"
+  },
+  {
+   "key": "hadis-241",
+   "ok": "B",
+   "src": "Sahih Buxoriy"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

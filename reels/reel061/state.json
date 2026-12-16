@@ -1,0 +1,20 @@
+{
+ "reel": "reel061",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "theme": "app",
+ "title": "Muso qissasi — 2 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-134",
+   "ok": "B",
+   "src": "Qur'on, Toha surasi, 11–12-oyatlar"
+  },
+  {
+   "key": "anbiyo-221",
+   "ok": "D",
+   "src": "Qur'on, Kahf surasi, 71 va 79-oyatlar"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

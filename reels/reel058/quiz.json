@@ -1,0 +1,36 @@
+{
+ "theme": "milky",
+ "banner": "Qur'on haqida 2 ta qiziq savol",
+ "topic": "QUR'ON HAQIDA",
+ "hook_icon": "book",
+ "q": [
+  {
+   "cat": "Qur'on",
+   "icon": "crescent",
+   "q": "Qur'onda nomi ochiq aytilgan yagona oy qaysi?",
+   "opts": [
+    "Muharram",
+    "Rajab",
+    "Zulhijja",
+    "Ramazon"
+   ],
+   "ok": "D",
+   "x": "Oylar ichida faqat Ramazonning nomi keladi: «Ramazon oyi — odamlarga hidoyat bo'lib Qur'on nozil qilingan oydir.»",
+   "src": "Qur'on, Baqara surasi, 185-oyat"
+  },
+  {
+   "cat": "Qur'on",
+   "icon": "scroll",
+   "q": "Qur'ondagi eng uzun oyat nima haqida?",
+   "opts": [
+    "Meros taqsimlash",
+    "Qarzni yozib qo'yish",
+    "Ro'za hukmlari",
+    "Haj amallari"
+   ],
+   "ok": "B",
+   "x": "Eng uzun oyat — qarz oyati. Unda qarzni yozib qo'yish va guvoh keltirish buyurilgan. Kichik bo'lsin, katta bo'lsin, yozishdan erinmanglar, deyiladi.",
+   "src": "Qur'on, Baqara surasi, 282-oyat"
+  }
+ ]
+}
