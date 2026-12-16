@@ -1,27 +1,30 @@
-SARLAVHA (sariq lenta): Islomiy bilimingizni tekshiring!
+SARLAVHA (sariq lenta): 2 ta savol — nechtasini topasiz?
 
-[HOOK] Keling, islomiy bilimingizni tekshirib ko'ramiz. Ikkita savol — javobni o'ylab turing.
+[HOOK] Ikkita savol. Birinchisi oson ko'rinadi — lekin unda tuzoq bor. Ikkalasini topsangiz, izohga «2/2» deb yozing.
 
-[1-SAVOL — Payg'ambarlar hayotidan] Iso alayhissalom bir kishining o'g'irlik qilayotganini ko'rdi. U kishi Alloh nomi bilan qasam ichib, inkor qildi. Shunda Iso alayhissalom nima dedi?
-   A) «Sen yolg'onchisan»
-   B) «Allohga iymon keltirdim, ko'zimga emas»
-   C) «Seni jazolayman»
-   D) «Guvoh keltir»
+[1-SAVOL — Qur'on · oson] Qur'onda ismi ochiq aytilgan YAGONA sahobiy kim?
+   A) Abu Bakr Siddiq
+   B) Umar ibn Xattob
+   C) Zayd ibn Horisa
+   D) Bilol ibn Raboh
 [3 soniya pauza, taymer]
-[JAVOB] To'g'ri javob — B) «Allohga iymon keltirdim, ko'zimga emas»
-[TUSHUNTIRISH] Iso alayhissalom Alloh nomini shunchalik ulug'ladiki, qasamni eshitib, o'z ko'zidan gumon qildi.
+[JAVOB] To'g'ri javob — C) Zayd ibn Horisa.
+[TUSHUNTIRISH] Ko'pchilik Abu Bakr deydi — mana tuzoq! Abu Bakr Qur'onda bor, lekin ismi aytilmay, g'ordagi «ikki kishining biri» deb keladi. Ismi ochiq aytilgan yagona sahobiy — Zayd.
+[MANBA] Qur'on, Ahzob surasi, 37-oyat; Tavba surasi, 40-oyat
+
+[O'TISH] Birinchisi qizdirish edi. Ikkinchisi qiyinroq.
+
+[2-SAVOL — Hadis · qiyin] Alloh rahmatni necha bo'lakka bo'lib, faqat bittasini yerga tushirgan?
+   A) O'n bo'lak
+   B) Yetmish bo'lak
+   C) Ming bo'lak
+   D) Yuz bo'lak
+[3 soniya pauza, taymer]
+[JAVOB] To'g'ri javob — D) Yuz bo'lak.
+[TUSHUNTIRISH] To'qson to'qqiz bo'lagini Alloh O'z huzurida saqlagan. Yer yuzidagi butun mehr — onaning bolasiga mehri ham, otning bolasini bosib olmaslik uchun tuyog'ini ko'tarishi ham — o'sha bitta bo'lakdan. Qiyomatda esa yuztasi ham to'liq bo'ladi.
 [MANBA] Imom Buxoriy va Muslim rivoyati
 
-[2-SAVOL — Sahobalar hayotidan] Yamomaning bir boshlig'i asir bo'lib, Masjidi Nabaviy ustuniga bog'lab qo'yildi. Uch kundan keyin ozod qilindi — u esa g'usl qilib, Islomni qabul qildi. Bu kim edi?
-   A) Ikrima ibn Abu Jahl
-   B) Suhayl ibn Amr
-   C) Sumoma ibn Usol
-   D) Adiy ibn Hotim
-[3 soniya pauza, taymer]
-[JAVOB] To'g'ri javob — C) Sumoma ibn Usol
-[TUSHUNTIRISH] Sumoma aytdi: «Yer yuzida yuzingizdan yomon ko'rgan yuzim yo'q edi. Endi esa u men uchun eng sevimli yuzga aylandi.»
-[MANBA] Imom Buxoriy va Muslim rivoyati
-
-[CTA] Siz nechta savolga to'g'ri javob berdingiz? Izohda yozing.
-Zikr marafonida bunday savollar 2000 dan ortiq: sahobalar, payg'ambarlar, Qur'on va hadis haqida. Har kuni bittadan yechsangiz, islomiy bilimingiz sezilarli oshadi. Qo'shilish uchun izohlarga «+» qoldiring yoki sahifamiz tepasidagi havola orqali o'ting.
-Videoni saqlab qo'ying va do'stlaringizni ham sinab ko'ring.
+[CTA] Nechtasini topdingiz? Izohda yozing.
+Zikr marafoni ilovasida har kuni ertalab 5 ta yangi savol keladi. Har to'g'ri javob — +10 ball, reytingda yaqinlaringiz bilan bellashasiz. 9 mavzu, 2000 dan ortiq savol — har kuni bilimingiz oshib boradi.
+Qo'shilish uchun izohlarga «+» qoldiring yoki sahifamiz tepasidagi havola orqali o'ting.
+Videoni yaqinlaringizga yuboring — kim ko'proq topar ekan?

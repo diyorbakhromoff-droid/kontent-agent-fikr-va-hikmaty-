@@ -4,35 +4,14 @@
  "format": "quiz",
  "quiz": [
   {
-   "key": "anbiyo-247",
-   "cat": "Payg'ambarlar hayotidan",
-   "q": "Iso alayhissalom bir kishining o'g'irlik qilayotganini ko'rdi. U kishi Alloh nomi bilan qasam ichib, inkor qildi. Shunda Iso alayhissalom nima dedi?",
-   "opts": [
-    "«Sen yolg'onchisan»",
-    "«Allohga iymon keltirdim, ko'zimga emas»",
-    "«Seni jazolayman»",
-    "«Guvoh keltir»"
-   ],
-   "ok": "B",
-   "x": "Iso alayhissalom Alloh nomini shunchalik ulug'ladiki, qasamni eshitib, o'z ko'zidan gumon qildi.",
-   "src": "Imom Buxoriy va Muslim rivoyati",
-   "src_v": "Bu Imom Buxoriy va Imom Muslim rivoyat qilgan hadisda keladi."
+   "key": "quron-049",
+   "ok": "C"
   },
   {
-   "key": "sahoba-242",
-   "cat": "Sahobalar hayotidan",
-   "q": "Yamomaning bir boshlig'i asir bo'lib, Masjidi Nabaviy ustuniga bog'lab qo'yildi. Uch kundan keyin ozod qilindi — u esa g'usl qilib, Islomni qabul qildi. Bu kim edi?",
-   "opts": [
-    "Ikrima ibn Abu Jahl",
-    "Suhayl ibn Amr",
-    "Sumoma ibn Usol",
-    "Adiy ibn Hotim"
-   ],
-   "ok": "C",
-   "x": "Sumoma aytdi: «Yer yuzida yuzingizdan yomon ko'rgan yuzim yo'q edi. Endi esa u men uchun eng sevimli yuzga aylandi.»",
-   "src": "Imom Buxoriy va Muslim rivoyati",
-   "src_v": "Bu Imom Buxoriy va Imom Muslim rivoyat qilgan hadisda keladi."
+   "key": "hadis-139",
+   "ok": "D"
   }
  ],
- "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5",
+ "version": 2
 }
