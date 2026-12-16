@@ -1,0 +1,38 @@
+{
+ "reel": "reel038",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz",
+ "quiz": [
+  {
+   "key": "sahoba-094",
+   "cat": "Sahobalar hayotidan",
+   "q": "Bir ayol sahobiyga Abu Talha sovchi bo'lib keldi. Ayol mahr sifatida faqat bitta narsa so'radi: uning Islomni qabul qilishini. Bu ayol kim edi?",
+   "opts": [
+    "Ummu Sulaym",
+    "Ummu Ayman",
+    "Ummu Harom",
+    "Ummu Atiyya"
+   ],
+   "ok": "A",
+   "x": "Ummu Sulaym — Anas ibn Molikning onasi. Tobein Sobit Bunoniy: «Ummu Sulaymning mahridan ulug'roq mahrni eshitmadim — u Islom edi», degan.",
+   "src": "Imom Nasoiy rivoyati",
+   "src_v": "Bu Imom Nasoiy rivoyatida keladi."
+  },
+  {
+   "key": "siyrat-163",
+   "cat": "Payg'ambarimiz hayotidan",
+   "q": "Isro kechasidan keyin Quraysh Payg'ambarimizni yolg'onchiga chiqardi va Baytul Maqdisning belgilarini so'radi. U zot qanday javob berdilar?",
+   "opts": [
+    "Abu Bakr javob berib qo'ydi",
+    "Javobni ertaga berdilar",
+    "Javob berishdan bosh tortdilar",
+    "Alloh uni ko'z oldilariga keltirdi"
+   ],
+   "ok": "D",
+   "x": "Payg'ambarimiz aytdilar: «Quraysh meni yolg'onchiga chiqarganda, Alloh Baytul Maqdisni ko'zim oldiga keltirdi. Men unga qarab, belgilarini aytib berdim.»",
+   "src": "Imom Buxoriy va Muslim rivoyati",
+   "src_v": "Bu Imom Buxoriy va Imom Muslim rivoyat qilgan hadisda keladi."
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}
