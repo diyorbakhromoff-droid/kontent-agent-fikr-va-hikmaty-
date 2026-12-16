@@ -1,0 +1,55 @@
+{
+ "banner": "Islomiy bilimingizni tekshiring!",
+ "hook": [
+  {
+   "k": 0,
+   "top": 420,
+   "a": "stamp",
+   "d": ".35",
+   "html": "<div class=\"stamp\"><span class=\"t-gold\">ISLOMIY TEST</span></div>"
+  },
+  {
+   "k": 1,
+   "top": 600,
+   "html": "<div class=\"mg\" style=\"font-size:400px;line-height:1\">?</div>"
+  },
+  {
+   "k": 5,
+   "top": 1060,
+   "html": "<div class=\"chip\" style=\"font-size:52px\"><span class=\"mg\" style=\"font-size:70px\">2</span> ta savol</div>"
+  },
+  {
+   "k": 7,
+   "top": 1220,
+   "html": "<div class=\"label\">JAVOBNI O'YLAB TURING</div>"
+  }
+ ],
+ "q": [
+  {
+   "cat": "Sahobalar hayotidan",
+   "q": "Bir sahobiy tunda Baqara surasini o'qiyotgan edi. Birdan oti bezovtalandi, osmonda esa chiroqlarga o'xshash soyabon paydo bo'ldi. Bu sahobiy kim edi?",
+   "opts": [
+    "Ubay ibn Ka'b",
+    "Usayd ibn Hudayr",
+    "Abdulloh ibn Mas'ud",
+    "Sa'd ibn Muoz"
+   ],
+   "ok": "B",
+   "x": "Payg'ambarimiz unga: «Ular sening ovozingga yaqinlashgan farishtalar edi. Agar o'qishda davom etganingda, odamlar ularni ko'rgan bo'lardi», dedilar.",
+   "src": "Sahih Buxoriy, Sahih Muslim"
+  },
+  {
+   "cat": "Payg'ambarlar hayotidan",
+   "q": "Saba malikasi Sulaymon alayhissalomning saroyiga kirdi. U saroyning billur sahnini nima deb o'yladi?",
+   "opts": [
+    "Oltin gilam",
+    "Muz qatlami",
+    "Chuqur suv",
+    "Ko'zgu devor"
+   ],
+   "ok": "C",
+   "x": "U etagini ko'tardi. Bu billur ekanini bilgach esa: «Sulaymon bilan birga olamlar Robbi Allohga taslim bo'ldim», dedi.",
+   "src": "Qur'on, Naml surasi, 44-oyat"
+  }
+ ]
+}

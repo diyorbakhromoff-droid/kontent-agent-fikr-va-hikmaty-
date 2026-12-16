@@ -1,0 +1,55 @@
+{
+ "banner": "Islomiy bilimingizni tekshiring!",
+ "hook": [
+  {
+   "k": 0,
+   "top": 420,
+   "a": "stamp",
+   "d": ".35",
+   "html": "<div class=\"stamp\"><span class=\"t-gold\">ISLOMIY TEST</span></div>"
+  },
+  {
+   "k": 1,
+   "top": 600,
+   "html": "<div class=\"mg\" style=\"font-size:400px;line-height:1\">?</div>"
+  },
+  {
+   "k": 5,
+   "top": 1060,
+   "html": "<div class=\"chip\" style=\"font-size:52px\"><span class=\"mg\" style=\"font-size:70px\">2</span> ta savol</div>"
+  },
+  {
+   "k": 7,
+   "top": 1220,
+   "html": "<div class=\"label\">JAVOBNI O'YLAB TURING</div>"
+  }
+ ],
+ "q": [
+  {
+   "cat": "Sahobalar hayotidan",
+   "q": "Bir ayol sahobiyga Abu Talha sovchi bo'lib keldi. Ayol mahr sifatida faqat bitta narsa so'radi: uning Islomni qabul qilishini. Bu ayol kim edi?",
+   "opts": [
+    "Ummu Sulaym",
+    "Ummu Ayman",
+    "Ummu Harom",
+    "Ummu Atiyya"
+   ],
+   "ok": "A",
+   "x": "Ummu Sulaym — Anas ibn Molikning onasi. Tobein Sobit Bunoniy: «Ummu Sulaymning mahridan ulug'roq mahrni eshitmadim — u Islom edi», degan.",
+   "src": "Sunan Nasoiy"
+  },
+  {
+   "cat": "Payg'ambarimiz hayotidan",
+   "q": "Isro kechasidan keyin Quraysh Payg'ambarimizni yolg'onchiga chiqardi va Baytul Maqdisning belgilarini so'radi. U zot qanday javob berdilar?",
+   "opts": [
+    "Abu Bakr javob berib qo'ydi",
+    "Javobni ertaga berdilar",
+    "Javob berishdan bosh tortdilar",
+    "Alloh uni ko'z oldilariga keltirdi"
+   ],
+   "ok": "D",
+   "x": "Payg'ambarimiz aytdilar: «Quraysh meni yolg'onchiga chiqarganda, Alloh Baytul Maqdisni ko'zim oldiga keltirdi. Men unga qarab, belgilarini aytib berdim.»",
+   "src": "Sahih Buxoriy, Sahih Muslim"
+  }
+ ]
+}
