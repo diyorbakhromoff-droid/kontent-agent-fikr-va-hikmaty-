@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#F6A8C0",
+  "#FFFFFF",
+  "#481232"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Yusuf alayhissalomning aybsizligi ko'ylagidagi qaysi belgi bilan ma'lum bo'ldi?",
+   "opts": [
+    "Yoqasi yirtilgani",
+    "Old tomondan yirtilgani",
+    "Qonga bo'yalgani",
+    "Orqa tomondan yirtilgani"
+   ],
+   "ok": "D",
+   "x": "Guvoh: «Agar ko'ylagi orqadan yirtilgan bo'lsa, u ayol yolg'on gapirgan, Yusuf rostgo'y», dedi. Ko'ylak orqadan yirtilgan edi.",
+   "src": "Qur'on, Yusuf surasi, 26–27-oyatlar"
+  }
+ ]
+}

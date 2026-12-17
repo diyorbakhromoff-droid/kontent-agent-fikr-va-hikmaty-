@@ -1,0 +1,15 @@
+{
+ "reel": "reel101",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz-1",
+ "theme": "pop",
+ "title": "Sulaymon shamoli — 1 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-081",
+   "ok": "C",
+   "src": "Qur'on, Saba surasi, 12-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#7CC6E8",
+  "#FFFFFF",
+  "#0B2545"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on",
+   "q": "Qadr surasiga ko'ra, Qadr kechasi nimadan yaxshiroq?",
+   "opts": [
+    "Ming kundan",
+    "Ming oydan",
+    "Yuz yildan",
+    "Ming yildan"
+   ],
+   "ok": "B",
+   "x": "«Qadr kechasi ming oydan yaxshiroqdir.» Ming oy — 83 yildan ko'proq.",
+   "src": "Qur'on, Qadr surasi, 3-oyat"
+  }
+ ]
+}

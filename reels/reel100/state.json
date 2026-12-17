@@ -1,0 +1,15 @@
+{
+ "reel": "reel100",
+ "holat": "Ssenariy tasdiqda",
+ "format": "quiz-1",
+ "theme": "pop",
+ "title": "Muso va lavhalar — 1 ta savol",
+ "quiz": [
+  {
+   "key": "anbiyo-215",
+   "ok": "C",
+   "src": "Qur'on, A'rof surasi, 150-oyat"
+  }
+ ],
+ "voice": "Tarkan 5WzTv66bK7WWszHUzwZ5"
+}

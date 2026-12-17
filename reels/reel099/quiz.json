@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#FF7A6B",
+  "#FFF4EA",
+  "#23203F"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Yusuf alayhissalom inisini o'z yonida olib qolish uchun uning yukiga nima qo'ydirdi?",
+   "opts": [
+    "Podshohning o'lchov idishini",
+    "Oltin uzukni",
+    "Maktubni",
+    "Kumush tangani"
+   ],
+   "ok": "A",
+   "x": "U podshohning o'lchov idishini inisining yukiga qo'ydirdi. Shu bilan inisini Misrda olib qoldi.",
+   "src": "Qur'on, Yusuf surasi, 70–76-oyatlar"
+  }
+ ]
+}

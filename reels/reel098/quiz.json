@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#5B6CF9",
+  "#FFFFFF",
+  "#FFE45E"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Qur'on qissasi",
+   "q": "Od qavmi o'zlariga azob olib kelayotgan narsani ko'rib, uni nima deb o'ylashdi?",
+   "opts": [
+    "Qum bo'roni",
+    "Yomg'irli bulut",
+    "Qushlar to'dasi",
+    "Qo'shin changi"
+   ],
+   "ok": "B",
+   "x": "Ular: «Bu bizga yomg'ir yog'diruvchi bulut», deyishdi. Yo'q, bu ular shoshilib so'ragan azob — shamol edi.",
+   "src": "Qur'on, Ahqof surasi, 24-oyat"
+  }
+ ]
+}

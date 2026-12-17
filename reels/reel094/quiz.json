@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#FFB59A",
+  "#FFF7F1",
+  "#5A1A2B"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Ibrohim alayhissalom qavmining butlarini sindirganda, qaysi birini butun qoldirdi?",
+   "opts": [
+    "Eng kichigini",
+    "Eng chiroyligini",
+    "Eng kattasini",
+    "Hech birini"
+   ],
+   "ok": "C",
+   "x": "U eng katta butni qoldirdi — qavmi o'sha butga murojaat qilsin, deb. So'rashganda: «Undan so'ranglar, agar gapira olsa», dedi.",
+   "src": "Qur'on, Anbiyo surasi, 58–63-oyatlar"
+  }
+ ]
+}

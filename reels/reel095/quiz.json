@@ -1,0 +1,26 @@
+{
+ "theme": "pop",
+ "palette": [
+  "#2EC4B6",
+  "#FFFFFF",
+  "#102A3B"
+ ],
+ "banner": "1 ta savol — topa olasizmi?",
+ "topic": "ISLOMIY TEST",
+ "hook_icon": "q",
+ "q": [
+  {
+   "cat": "Payg'ambarlar qissasi",
+   "q": "Yusuf alayhissalomning ko'ylagi Ya'qub alayhissalomning yuziga tashlanganda nima bo'ldi?",
+   "opts": [
+    "Yig'lab yubordi",
+    "Ko'zlari qayta ko'ra boshladi",
+    "Uxlab qoldi",
+    "Yo'lga otlandi"
+   ],
+   "ok": "B",
+   "x": "G'amdan oqarib ketgan ko'zlari ko'ylak yuziga tashlanishi bilan qayta ko'ra boshladi.",
+   "src": "Qur'on, Yusuf surasi, 96-oyat"
+  }
+ ]
+}
