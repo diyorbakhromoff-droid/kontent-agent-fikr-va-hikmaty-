@@ -46,13 +46,14 @@ jobs:
               pathlib.Path(f"/tmp/part{i:02d}.txt").write_text(p[:4096])
           PY
               for p in /tmp/part*.txt; do
-                curl -fsS --data-urlencode chat_id="$CHAT" --data-urlencode text@"$p" \
+                curl -fsS --retry 6 --retry-delay 5 --retry-all-errors --data-urlencode chat_id="$CHAT" --data-urlencode text@"$p" \
                   --data-urlencode disable_web_page_preview=true \
-                  "https://api.telegram.org/bot$TOKEN/sendMessage" > /dev/null
+                  "https://api.telegram.org/bot$TOKEN/sendMessage" > /dev/null || { st "SEND_FAILED $f"; git add -A .; git commit -qm "startup news: partial" || true; git pull --rebase -q; git push -q; exit 1; }
+                sleep 3
               done
               rm -f /tmp/part*.txt
               mkdir -p startup/sent; git mv "$f" startup/sent/ 2>/dev/null || mv "$f" startup/sent/
-              sent=$((sent+1))
+              sent=$((sent+1)); git add -A startup
             done
             st "OK sent=$sent chat=$CHAT"
           fi
