@@ -37,6 +37,16 @@ def main():
         offset = u["update_id"]
         # remember group / channel id when bot is added
         mcm = u.get("my_chat_member")
+        # a CHANNEL where the bot becomes admin = the daily startup-news channel (config/startup_channel.json)
+        sc_file = ROOT / "config/startup_channel.json"
+        if mcm and mcm["chat"]["type"] == "channel" and mcm.get("new_chat_member", {}).get("status") == "administrator" \
+                and not sc_file.exists():
+            sc_file.parent.mkdir(exist_ok=True)
+            sc_file.write_text(json.dumps({"chat_id": mcm["chat"]["id"], "chat_title": mcm["chat"].get("title", "")},
+                                          ensure_ascii=False, indent=1))
+            call("sendMessage", chat_id=mcm["chat"]["id"],
+                 text="✅ Ulandi. Har kuni ertalab startup yangiliklari shu kanalga chiqadi.")
+            continue
         if mcm and mcm["chat"]["type"] in ("group", "supergroup", "channel"):
             if not cfg.get("chat_id"):
                 cfg["chat_id"] = mcm["chat"]["id"]; cfg["chat_title"] = mcm["chat"].get("title", "")

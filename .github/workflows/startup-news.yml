@@ -1,0 +1,59 @@
+name: Startup news to channel
+# The daily "startup news" task pushes startup/<date>.json = {"text": "..."}.
+# This sends it to the private channel saved in config/startup_channel.json
+# (the bot saves it by itself when it is made admin of a channel).
+on:
+  workflow_dispatch:
+  push:
+    paths: ["startup/**.json"]
+permissions:
+  contents: write
+concurrency: { group: telegram, cancel-in-progress: false }
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find channel and send
+        env: { TOKEN: "${{ secrets.TELEGRAM_BOT_TOKEN }}" }
+        run: |
+          set -e
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          mkdir -p config
+          st(){ echo "$(date -u +%FT%TZ) $1" > config/startup_status.txt; }
+          [ -n "$TOKEN" ] || { st "NO_TOKEN"; }
+          [ -n "$TOKEN" ] && python3 scripts/tg_poll.py
+          CHAT=$(jq -r '.chat_id // empty' config/startup_channel.json 2>/dev/null || true)
+          if [ -z "$CHAT" ]; then
+            st "NO_CHANNEL (botni kanalga admin qiling)"
+          else
+            sent=0
+            for f in startup/*.json; do
+              [ -f "$f" ] || continue
+              jq -r .text "$f" > /tmp/msg.txt
+              # Telegram limit 4096 chars: split on blank lines into parts
+              python3 - <<'PY'
+          import pathlib
+          t = pathlib.Path("/tmp/msg.txt").read_text().strip()
+          parts, cur = [], ""
+          for block in t.split("\n\n"):
+              if len(cur) + len(block) + 2 > 3900 and cur:
+                  parts.append(cur); cur = block
+              else:
+                  cur = (cur + "\n\n" + block) if cur else block
+          if cur: parts.append(cur)
+          for i, p in enumerate(parts):
+              pathlib.Path(f"/tmp/part{i:02d}.txt").write_text(p[:4096])
+          PY
+              for p in /tmp/part*.txt; do
+                curl -fsS --data-urlencode chat_id="$CHAT" --data-urlencode text@"$p" \
+                  --data-urlencode disable_web_page_preview=true \
+                  "https://api.telegram.org/bot$TOKEN/sendMessage" > /dev/null
+              done
+              rm -f /tmp/part*.txt
+              mkdir -p startup/sent; git mv "$f" startup/sent/ 2>/dev/null || mv "$f" startup/sent/
+              sent=$((sent+1))
+            done
+            st "OK sent=$sent chat=$CHAT"
+          fi
+          git add -A . ; git diff --cached --quiet || (git commit -qm "startup news: sent" && git pull --rebase -q && git push -q)
