@@ -52,6 +52,14 @@ def main():
                 cfg["chat_id"] = mcm["chat"]["id"]; cfg["chat_title"] = mcm["chat"].get("title", "")
                 call("sendMessage", chat_id=cfg["chat_id"],
                      text="✅ Reels agent ulandi. Tasdiq xabarlari shu yerga keladi.")
+        cp = u.get("channel_post")
+        if cp and cp["chat"]["type"] == "channel" and not sc_file.exists():
+            sc_file.parent.mkdir(exist_ok=True)
+            sc_file.write_text(json.dumps({"chat_id": cp["chat"]["id"], "chat_title": cp["chat"].get("title", "")},
+                                          ensure_ascii=False, indent=1))
+            call("sendMessage", chat_id=cp["chat"]["id"],
+                 text="✅ Ulandi. Har kuni ertalab startup yangiliklari shu kanalga chiqadi.")
+            continue
         msg = u.get("message") or u.get("channel_post")
         if msg and msg["chat"]["type"] in ("group", "supergroup", "channel") and not cfg.get("chat_id"):
             cfg["chat_id"] = msg["chat"]["id"]; cfg["chat_title"] = msg["chat"].get("title", "")
